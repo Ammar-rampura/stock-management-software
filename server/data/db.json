@@ -1,0 +1,6858 @@
+{
+  "fileName": "stocks-050726.xlsx",
+  "uploadedAt": 1783526122819,
+  "staff": [
+    {
+      "id": "s01",
+      "name": "DHANRAJ",
+      "role": "INCHARGE"
+    },
+    {
+      "id": "s02",
+      "name": "ASHISH",
+      "role": "OPERATOR"
+    },
+    {
+      "id": "s04",
+      "name": "SONU",
+      "role": "SUPERVISOR"
+    },
+    {
+      "id": "s05",
+      "name": "ANANAD",
+      "role": "SUPERVISOR"
+    },
+    {
+      "id": "s06",
+      "name": "JAMEEL",
+      "role": "SUPERVISOR"
+    },
+    {
+      "id": "s07",
+      "name": "PANKAJ",
+      "role": "SUPERVISOR"
+    },
+    {
+      "id": "s08",
+      "name": "SANJAY",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s09",
+      "name": "NANDU",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s10",
+      "name": "ANTARSINGH",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s11",
+      "name": "RAKESH",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s12",
+      "name": "SONU",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s13",
+      "name": "NEERAJ",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s14",
+      "name": "MANOJ",
+      "role": "LABOUR"
+    },
+    {
+      "id": "s15",
+      "name": "JEETU",
+      "role": "LABOUR"
+    }
+  ],
+  "items": [
+    {
+      "id": "i0",
+      "category": "AER",
+      "sku": "40039568",
+      "name": "AER TWIST FRESH LUSH GRN 45g M425P15 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i1",
+      "category": "AER",
+      "sku": "40041188",
+      "name": "AER TWIST PET CRUSH PINK 45g M425P15 TOTAL",
+      "expected": 24,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i2",
+      "category": "AER",
+      "sku": "40041315",
+      "name": "AER O coolaqua 7.5g M99 PO60 TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i3",
+      "category": "AER",
+      "sku": "40041316",
+      "name": "AER O muskaftsmoke 7.5g M99 PO60 TOTAL",
+      "expected": 0.783,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i4",
+      "category": "AER",
+      "sku": "40041325",
+      "name": "AER O Roseblossom 7.5g M99 PO60 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i5",
+      "category": "AER",
+      "sku": "40041825",
+      "name": "AerTwist Gel CarF PetCrsh CSD45gM425P15 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i6",
+      "category": "AER",
+      "sku": "40043845",
+      "name": "AER Matic Combi Smart-Alive225ml M895P6 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i7",
+      "category": "AER",
+      "sku": "40050609",
+      "name": "AER O ASSORTEDPO3 22.5G M270.00 P20 TOTAL",
+      "expected": 8.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i8",
+      "category": "AER",
+      "sku": "40050742",
+      "name": "AER POWER POCKET LEMTANGYDEL 10G M65P120 TOTAL",
+      "expected": 0.783,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i9",
+      "category": "AER",
+      "sku": "40050754",
+      "name": "AER POWER POCKET JASFLORDELI 10G M65P120 TOTAL",
+      "expected": 0.608,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i10",
+      "category": "AER",
+      "sku": "40050878",
+      "name": "AER PO3 PCKET BATHFRAG ASSRT M195P36 CSD TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i11",
+      "category": "AER",
+      "sku": "40055905",
+      "name": "BLOQ CITRUS 40G M99 P48 CARTON PO6 TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i12",
+      "category": "AER",
+      "sku": "40056202",
+      "name": "AER PWRPCKT LEMTGYDEL 10G M60P120 D2D TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i13",
+      "category": "AER",
+      "sku": "40056208",
+      "name": "AER POWERPOCKET SEABREEZE 10G M65P120 TOTAL",
+      "expected": 0.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i14",
+      "category": "AER",
+      "sku": "40056375",
+      "name": "AER PWR POCKET LAV BLOOM 10G M65P120NP TOTAL",
+      "expected": 0.95,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i15",
+      "category": "AER",
+      "sku": "40058398",
+      "name": "AER PLUG VIOLET BLOOM COMBI1M+2R M249P24 TOTAL",
+      "expected": 0.834,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i16",
+      "category": "AER",
+      "sku": "40058975",
+      "name": "AER O MARINEESCAPE 7.5G M447 P20 TOTAL",
+      "expected": 31,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i17",
+      "category": "AER",
+      "sku": "40059049",
+      "name": "AER O COOLAQUA 7.5G M99 P72 HANGER TOTAL",
+      "expected": 37,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i18",
+      "category": "AER",
+      "sku": "40059117",
+      "name": "AER MATIC COMBI CSB 210ML P6 M549 TOTAL",
+      "expected": 0.334,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i19",
+      "category": "AER",
+      "sku": "40059718",
+      "name": "AER PLUG REFILL VIOLET BLOOM 2R M199P36 TOTAL",
+      "expected": 27,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i20",
+      "category": "AER",
+      "sku": "40059719",
+      "name": "AER PLUG REFILL ROSE BLOSSOM 2R M199P36 TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i21",
+      "category": "AER",
+      "sku": "40059735",
+      "name": "AER SPRAY MYSTIC MUSK 200ML M99P24 TOTAL",
+      "expected": 56,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i22",
+      "category": "AER",
+      "sku": "40059736",
+      "name": "AER SPRAY COOLAQUA 200ML M99P24 TOTAL",
+      "expected": 115.834,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i23",
+      "category": "AER",
+      "sku": "40059737",
+      "name": "AER SPRAY ROSEBLOSSOM 200ML M99P24 TOTAL",
+      "expected": 135,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i24",
+      "category": "AER",
+      "sku": "40059738",
+      "name": "AER SPRAY FOREST FRESH 200ML M99P24 TOTAL",
+      "expected": 174,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i25",
+      "category": "AER",
+      "sku": "40059739",
+      "name": "AER SPRAY LAVENDERBLOOM 200ML M99P24 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i26",
+      "category": "AER",
+      "sku": "40060029",
+      "name": "AER MATIC SPRAY REFILL FLG 210ML M249P18 TOTAL",
+      "expected": 77,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i27",
+      "category": "AER",
+      "sku": "40060030",
+      "name": "AER MATIC REFILL ALIVE 225ML M249P18 TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i28",
+      "category": "AER",
+      "sku": "40060032",
+      "name": "AER MATIC SPRY RFILL PCP210ML M249P18 NF TOTAL",
+      "expected": 211,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i29",
+      "category": "AER",
+      "sku": "40060033",
+      "name": "AER MATIC REFILL PASSION 225ML M249P18 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i30",
+      "category": "AER",
+      "sku": "40060034",
+      "name": "AER MATIC SPRY RFILL VVB 210ML M249P18NF TOTAL",
+      "expected": 124,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i31",
+      "category": "AER",
+      "sku": "40060217",
+      "name": "AER SPRAY JASMINEDELIGHT 200ML M99P24 TOTAL",
+      "expected": 70,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i32",
+      "category": "AER",
+      "sku": "40060427",
+      "name": "AER MATIC SPRY RFILL RFT210ML M249P18 NF TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i33",
+      "category": "AER",
+      "sku": "40060879",
+      "name": "AER PO3 PWERPOCKT ASSRTED M195P36ECOM NF TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i34",
+      "category": "AER",
+      "sku": "40062012",
+      "name": "AER PLUG V BLOOM 25ML COMBI1M+2R M249P24 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i35",
+      "category": "AER",
+      "sku": "40062265",
+      "name": "AER MATIC SPRAY REF CSB 210ML M249P18 NP TOTAL",
+      "expected": 137,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i36",
+      "category": "AER",
+      "sku": "40062271",
+      "name": "AER O COOLAQUAPO3 22.5G M270 P20 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i37",
+      "category": "AER",
+      "sku": "40062301",
+      "name": "AER O AERO ASSORTED P03 NS22.5G M285 P20 TOTAL",
+      "expected": 100,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i38",
+      "category": "AER",
+      "sku": "40063017",
+      "name": "AER PO3 PWERPOCKT ASSRTED M210P36ECOM NF TOTAL",
+      "expected": 93,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i39",
+      "category": "AER",
+      "sku": "40063018",
+      "name": "AERPOWERPOCKET BERRYRUSH 10G M70P120 NF TOTAL",
+      "expected": 23,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i40",
+      "category": "AER",
+      "sku": "40063020",
+      "name": "AERPWRPCKT ROSEFRBLOSSM 10G M70P120NP NF TOTAL",
+      "expected": 93,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i41",
+      "category": "AER",
+      "sku": "40063021",
+      "name": "AERPWRPCKT LAV BLOOM 10G M70P120NP TOTAL",
+      "expected": 95,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i42",
+      "category": "AER",
+      "sku": "40063022",
+      "name": "AER PO5 PWRPCKT ASSORTED M350P24 ECOM NF TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i43",
+      "category": "AER",
+      "sku": "40063025",
+      "name": "AERPWRPCKT JASFLORDELI 10G M70P120 NF TOTAL",
+      "expected": 59,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i44",
+      "category": "AER",
+      "sku": "40063026",
+      "name": "AERPOWERPOCKET SEABREEZE 10G M70P120 NEW TOTAL",
+      "expected": 59,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i45",
+      "category": "AER",
+      "sku": "40063169",
+      "name": "AER PO4 POCKET ASRTED 40G M260 P36MT NWA TOTAL",
+      "expected": 163,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i46",
+      "category": "AER",
+      "sku": "40063170",
+      "name": "AER PO4 POCKET ASRTED 40G M240 P36MT NWA TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i47",
+      "category": "AER",
+      "sku": "40063404",
+      "name": "AERPOWERPOCKET SEABREEZE 10G M70P120 TOTAL",
+      "expected": 25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i48",
+      "category": "AER",
+      "sku": "40063421",
+      "name": "AERPWRPCKT LEMTANGYDEL 10G M70P120 TOTAL",
+      "expected": 153,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i49",
+      "category": "AER",
+      "sku": "40063613",
+      "name": "AER MATIC COMBI VVB 210ML P6 M599 NF TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i50",
+      "category": "AER",
+      "sku": "40063614",
+      "name": "AER MATC CMBI RYL VANILLA 210ML P6 M599 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i51",
+      "category": "AER",
+      "sku": "40063617",
+      "name": "AER MATIC COMBI PCP 210ML P6 M599 NF TOTAL",
+      "expected": 27,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i52",
+      "category": "AER",
+      "sku": "40063667",
+      "name": "AER POWER POKET LMN T PO3 GT M180 P36 RM TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i53",
+      "category": "AER",
+      "sku": "40063688",
+      "name": "AER SPRAY LAVENDERBLOOM 180ML M99P24 TOTAL",
+      "expected": 98,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i54",
+      "category": "AER",
+      "sku": "40063699",
+      "name": "AER SPRAY JASMINEDELIGHT 180ML M99P24 TOTAL",
+      "expected": 202,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i55",
+      "category": "AER",
+      "sku": "40063700",
+      "name": "AER SPRAY FOREST FRESH 180ML M99P24 TOTAL",
+      "expected": 150,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i56",
+      "category": "AER",
+      "sku": "40063715",
+      "name": "AER MATIC COMBI CSB 210ML P6 M599 TOTAL",
+      "expected": 19,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i57",
+      "category": "AER",
+      "sku": "40063747",
+      "name": "AER SPRAY ROSEBLOSSOM 180ML M99P24 TOTAL",
+      "expected": 130,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i58",
+      "category": "AER",
+      "sku": "40063752",
+      "name": "AER SPRAY CITRUS BLAST 180ML M99P24 TOTAL",
+      "expected": 34,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i59",
+      "category": "AER",
+      "sku": "40063753",
+      "name": "AER SPRAY COOLAQUA 180ML M99P24 TOTAL",
+      "expected": 59,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i60",
+      "category": "AER",
+      "sku": "40063794",
+      "name": "AER SPRAY SANDAL BLISS 180ML M99P24 TOTAL",
+      "expected": 110,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i61",
+      "category": "AER",
+      "sku": "40063809",
+      "name": "AER MATIC COMBI VVB 210ML P6 M599 IMPORT TOTAL",
+      "expected": 11,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i62",
+      "category": "AER",
+      "sku": "40063815",
+      "name": "AERPWRPCKT LEMON TANGY B4G1 M280P24  NF TOTAL",
+      "expected": 84,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i63",
+      "category": "AER",
+      "sku": "40063816",
+      "name": "AERPWRPCKT LAVENDER BLM B4G1 M280P24  NF TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i64",
+      "category": "AER",
+      "sku": "40064083",
+      "name": "AER TWIST FRESH LUSH GRN 45G M425P15 RM TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i65",
+      "category": "AER",
+      "sku": "40064085",
+      "name": "AER TWIST COOL SURF BLUE 45G M425P15 RM TOTAL",
+      "expected": 0.4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i66",
+      "category": "AER",
+      "sku": "40064163",
+      "name": "AERPLUG VIOLET BLOOM COMBI1M+2R M275P24 TOTAL",
+      "expected": 31,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i67",
+      "category": "AER",
+      "sku": "40064164",
+      "name": "AERPLUG ROSE BLOSSOM COMBI1M+2R M275P24 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i68",
+      "category": "CINTHOL",
+      "sku": "40036773",
+      "name": "*CinCool125gPO3P40M168MTBandedNEW TOTAL",
+      "expected": 41.6,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i69",
+      "category": "CINTHOL",
+      "sku": "40036790",
+      "name": "*Cin Cool 100g Singles M45 P150 New TOTAL",
+      "expected": 0.967,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i70",
+      "category": "CINTHOL",
+      "sku": "40036892",
+      "name": "Cin Cool 125g PO3(banded) P40 M168-CSD TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i71",
+      "category": "CINTHOL",
+      "sku": "40043909",
+      "name": "*Cin Lime 100g PO4 M150 P36 TN TOTAL",
+      "expected": 0.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i72",
+      "category": "CINTHOL",
+      "sku": "40044120",
+      "name": "*Cin Orig 150g PO4 M282 P24  - Carton TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i73",
+      "category": "CINTHOL",
+      "sku": "40049654",
+      "name": "Cin Lime Bdywash Bottle 200ml M 120P30 TOTAL",
+      "expected": 15.433,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i74",
+      "category": "CINTHOL",
+      "sku": "40049658",
+      "name": "Cin Org Bdywash Bottle 200ml M120 P30 TOTAL",
+      "expected": 18.733,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i75",
+      "category": "CINTHOL",
+      "sku": "40049659",
+      "name": "Cin Lime Bdywsh 600mlCombi(B+2R) M280P12 TOTAL",
+      "expected": 2.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i76",
+      "category": "CINTHOL",
+      "sku": "40049660",
+      "name": "Cin Org Bdywsh 600mlCombi(B+2R) M280 P12 TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i77",
+      "category": "CINTHOL",
+      "sku": "40050470",
+      "name": "*CIN TALC LIME 300G M185.00 P24 TOTAL",
+      "expected": 0.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i78",
+      "category": "CINTHOL",
+      "sku": "40050632",
+      "name": "*CIN LIME 75G PO4 M115.00 P50ROI TOTAL",
+      "expected": 0.28,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i79",
+      "category": "CINTHOL",
+      "sku": "40057436",
+      "name": "*CIN LIME 75G PO4 M100 P50 TOTAL",
+      "expected": 0.88,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i80",
+      "category": "CINTHOL",
+      "sku": "40057928",
+      "name": "CIN COOL BDYWASH BOTTLE 200ML M120P30 TOTAL",
+      "expected": 50,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i81",
+      "category": "CINTHOL",
+      "sku": "40059013",
+      "name": "*CIN ORIGINAL 100G NP SINGLE M45 P160 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i82",
+      "category": "CINTHOL",
+      "sku": "40059094",
+      "name": "*CIN ORIG 100G NP SINGLE M50 P160 CSD TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i83",
+      "category": "CINTHOL",
+      "sku": "40059773",
+      "name": "CIN ORG BDYWASH BOTTLE 750ML M330P12 TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i84",
+      "category": "CINTHOL",
+      "sku": "40059774",
+      "name": "CIN LIME BDYWASH BOTTLE 750ML M330P12 TOTAL",
+      "expected": 24,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i85",
+      "category": "CINTHOL",
+      "sku": "40059775",
+      "name": "CIN COOL BDYWASH BOTTLE 750ML M330P12 TOTAL",
+      "expected": 13.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i86",
+      "category": "CINTHOL",
+      "sku": "40060251",
+      "name": "CIN ORG100G PO4 M155 P36 NEW TOTAL",
+      "expected": 0.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i87",
+      "category": "CINTHOL",
+      "sku": "40060252",
+      "name": "CIN LIME 100G SINGLES M40 P150 NEW TOTAL",
+      "expected": 13,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i88",
+      "category": "CINTHOL",
+      "sku": "40060260",
+      "name": "CIN LIME 150G PO4 M210 P24 CARTN MT NEW TOTAL",
+      "expected": 80,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i89",
+      "category": "CINTHOL",
+      "sku": "40060290",
+      "name": "CIN H+ 100G B4G1 CRTN M225 P30-MT TFM 70 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i90",
+      "category": "CINTHOL",
+      "sku": "40060449",
+      "name": "CIN SANDAL BDYWASH BOTTLE 200ML M120P30 TOTAL",
+      "expected": 28,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i91",
+      "category": "CINTHOL",
+      "sku": "40060450",
+      "name": "CIN SANDAL BDYWASH BOTTLE 750ML M330P12 TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i92",
+      "category": "CINTHOL",
+      "sku": "40060535",
+      "name": "CIN SHAVING CREAM LIME FRESH 78G M80 P72 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i93",
+      "category": "CINTHOL",
+      "sku": "40061000",
+      "name": "CINORIGINALTALC300G M190 P24 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i94",
+      "category": "CINTHOL",
+      "sku": "40062512",
+      "name": "CIN LIME 40G SING M10 P216 RSTRD TOTAL",
+      "expected": 367.91700000000003,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i95",
+      "category": "CINTHOL",
+      "sku": "40062513",
+      "name": "CIN COOL 40G M10 P216 RSTRD TOTAL",
+      "expected": 17.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i96",
+      "category": "CINTHOL",
+      "sku": "40063011",
+      "name": "CIN H+ 100G B4G1 CRTN M225 P30 MT RSTRD TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i97",
+      "category": "CINTHOL",
+      "sku": "40063183",
+      "name": "CIN LIME 100G B4G1 P30M185 MT NEW RSTRD TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i98",
+      "category": "CINTHOL",
+      "sku": "40063451",
+      "name": "CIN ORIG 150G PO4 M270 P24  - CARTON TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i99",
+      "category": "CINTHOL",
+      "sku": "40063453",
+      "name": "CIN ORG100G PO4 M165 P36 NEW TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i100",
+      "category": "CINTHOL",
+      "sku": "40063457",
+      "name": "CIN ORIGINAL 100G NP SINGLE M42 P160 TOTAL",
+      "expected": 6,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i101",
+      "category": "CINTHOL",
+      "sku": "40063579",
+      "name": "CIN COOL 100G B4G1 M210MCRT P30 MT RSTRD TOTAL",
+      "expected": 46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i102",
+      "category": "CINTHOL",
+      "sku": "40063581",
+      "name": "CIN COOL 75G PO4 M110 P50 NEWRSTRD TOTAL",
+      "expected": 31,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i103",
+      "category": "CINTHOL",
+      "sku": "40063587",
+      "name": "CIN HEALTH+ 100G PO3M140 P50 GT RSTRD TOTAL",
+      "expected": 40,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i104",
+      "category": "CINTHOL",
+      "sku": "40063590",
+      "name": "CIN COOL 150G PO4 M225 P24 CRTN NEWRSTRD TOTAL",
+      "expected": 215,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i105",
+      "category": "CINTHOL",
+      "sku": "40063593",
+      "name": "CINLIME 150GPO4 M220P24 CRTN MT NEWRSTRD TOTAL",
+      "expected": 27,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i106",
+      "category": "CINTHOL",
+      "sku": "40063691",
+      "name": "CIN COOL 100G PO4M145 P36 NEW RSTRD TOTAL",
+      "expected": 90,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i107",
+      "category": "CINTHOL",
+      "sku": "40063808",
+      "name": "CIN LIME 100G B4G1 M180P36 GT(ROI)RSTRD TOTAL",
+      "expected": 485,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i108",
+      "category": "CINTHOL",
+      "sku": "40063810",
+      "name": "CIN LIME 125G PO3 (BANDED) M140 P40-MT TOTAL",
+      "expected": 46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i109",
+      "category": "EXPERT",
+      "sku": "40037136",
+      "name": "Expert CrèmePO4NBrwnM128P24MT TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i110",
+      "category": "EXPERT",
+      "sku": "40038890",
+      "name": "Godrej Selfie SHC 5ml+5ml P360 M15 NBlck TOTAL",
+      "expected": 56,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i111",
+      "category": "EXPERT",
+      "sku": "40038891",
+      "name": "Godrej Selfie SHC 5ml+5ml P360 M15 NBrwn TOTAL",
+      "expected": 31,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i112",
+      "category": "EXPERT",
+      "sku": "40038927",
+      "name": "GodrejSelfieSHC 9ml+9ml P144 M30 NBlck TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i113",
+      "category": "EXPERT",
+      "sku": "40038941",
+      "name": "Godrej SelfieSHC 9ml+9ml P144 M25 NBlck TOTAL",
+      "expected": 2.243,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i114",
+      "category": "EXPERT",
+      "sku": "40042083",
+      "name": "Godrej Selfie SHC NtBlck18mlPO8P144M30MT TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i115",
+      "category": "EXPERT",
+      "sku": "40042647",
+      "name": "Expert Crème Nt Blk PO8 M37 P240 MT TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i116",
+      "category": "EXPERT",
+      "sku": "40042658",
+      "name": "Expert Crème Drk Bwn PO8 M37 P240-MT TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i117",
+      "category": "EXPERT",
+      "sku": "40043878",
+      "name": "ExpCreme 20g Blk Brwn PO10 P240 M40 TOTAL",
+      "expected": 0.55,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i118",
+      "category": "EXPERT",
+      "sku": "40043900",
+      "name": "Expert crème Nat Bwn PO8 M40 P240-MT TOTAL",
+      "expected": 0.867,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i119",
+      "category": "EXPERT",
+      "sku": "40056906",
+      "name": "Expert GERC DBROWN 50G+50ML BOX M130 P36 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i120",
+      "category": "EXPERT",
+      "sku": "40058677",
+      "name": "EXPCRM 11G NBLK M15.00 P240 TOTAL",
+      "expected": 0.771,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i121",
+      "category": "EXPERT",
+      "sku": "40059717",
+      "name": "GODREJ SELFIE SHC NTBLCK18MLPO4P36M120 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i122",
+      "category": "EXPERT",
+      "sku": "40061122",
+      "name": "EXPCRM 20G+20ML+2ML P010 NATBRWN P240M40 TOTAL",
+      "expected": 54,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i123",
+      "category": "EXPERT",
+      "sku": "40062018",
+      "name": "GODREJ XPRSS SHC 9+9ML P144 M30 NBLK ND TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i124",
+      "category": "EXPERT",
+      "sku": "40062022",
+      "name": "GODREJ XPRSS SHC 5+5ML P360 M15 NBLCK ND TOTAL",
+      "expected": 83,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i125",
+      "category": "EXPERT",
+      "sku": "40062023",
+      "name": "EXPCRM 11G NBLK M15 P240 ND TOTAL",
+      "expected": 452,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i126",
+      "category": "EXPERT",
+      "sku": "40062024",
+      "name": "EXPCRM 11G NAT BRWN M15 P240 ND TOTAL",
+      "expected": 130,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i127",
+      "category": "EXPERT",
+      "sku": "40063016",
+      "name": "EXPCRM 20G+20ML+2ML DBRN PO10 P240 M40ND TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i128",
+      "category": "EXPERT",
+      "sku": "40063168",
+      "name": "EXPCRM 20G+20ML+2ML P010 NTBRN P240M40ND TOTAL",
+      "expected": 72,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i129",
+      "category": "EXPERT",
+      "sku": "40063178",
+      "name": "EXPCRM 20G+20ML+2ML BKBRN PO10P240M40ND TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i130",
+      "category": "EXPERT",
+      "sku": "40063179",
+      "name": "EXPCRM 20G+20G+2ML P010 NBLK P240 M40 ND TOTAL",
+      "expected": 3.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i131",
+      "category": "EXPERT",
+      "sku": "40063180",
+      "name": "EXPCRM 20G+20ML+2ML BUR PO10 P240 M40 ND TOTAL",
+      "expected": 25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i132",
+      "category": "EXPERT",
+      "sku": "40063417",
+      "name": "EPHC ORG P010 3GX90 M200 P90 NFR ND TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i133",
+      "category": "EXPERT",
+      "sku": "40063422",
+      "name": "EXPERT CRÈMEPO4NATBLKM148P24 ECOM ND TOTAL",
+      "expected": 19,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i134",
+      "category": "EXPERT",
+      "sku": "40063424",
+      "name": "EXPERT CRÈME NT BLK PO8 M40 P240 MT ND TOTAL",
+      "expected": 23,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i135",
+      "category": "EXPERT",
+      "sku": "40063425",
+      "name": "EXPERT CRÈME DRK BWN PO8 M40 P240-MT ND TOTAL",
+      "expected": 26,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i136",
+      "category": "EXPERT",
+      "sku": "40063426",
+      "name": "EXPERT CRÈME BLKBWN PO8 M40 P240-MT ND TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i137",
+      "category": "EXPERT",
+      "sku": "40063427",
+      "name": "EXPERT CRÈME NAT BWN PO8 M40 P240-MT ND TOTAL",
+      "expected": 47,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i138",
+      "category": "EXPERT",
+      "sku": "40063637",
+      "name": "EXPCRM 11G BURGUNDY M15 P240 ND TOTAL",
+      "expected": 41,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i139",
+      "category": "EXPERT",
+      "sku": "40063754",
+      "name": "EXPCRM 11G BLK BRWN P240 M15 HRM TOTAL",
+      "expected": 466,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i140",
+      "category": "EZEE",
+      "sku": "40042839",
+      "name": "Ezee 2Kg Pouch PK 6 MRP399 MT TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i141",
+      "category": "EZEE",
+      "sku": "40043397",
+      "name": "GENTEEL 1KG+1KG MRP300P6 Ecom TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i142",
+      "category": "EZEE",
+      "sku": "40050553",
+      "name": "GENTEEL 3.2KG POUCH M440.00 P4 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i143",
+      "category": "EZEE",
+      "sku": "40056815",
+      "name": "EZEE SACHET 18G (12U X 54N) P648 M5 NF TOTAL",
+      "expected": 212,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i144",
+      "category": "EZEE",
+      "sku": "40056833",
+      "name": "EZEE 36G SACHET (12UX18N) M10 P216 NF TOTAL",
+      "expected": 409,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i145",
+      "category": "EZEE",
+      "sku": "40057365",
+      "name": "EZEE 1KG POUCH M199 P12 NF OA FRSH STOCK TOTAL",
+      "expected": 1.416,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i146",
+      "category": "EZEE",
+      "sku": "40057605",
+      "name": "GENTEEL 4KG POUCH M650 P3 FL TOTAL",
+      "expected": 44,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i147",
+      "category": "EZEE",
+      "sku": "40058051",
+      "name": "GODREJ FAB 950ML POUCH PK12 M99.00 TOTAL",
+      "expected": 0.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i148",
+      "category": "EZEE",
+      "sku": "40058882",
+      "name": "GENTEEL TL 3.2KG POUCH M480 P4 NEWF TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i149",
+      "category": "EZEE",
+      "sku": "40059588",
+      "name": "EZEE 2KG POUCH M430 P6 NF OA NEW PACK TOTAL",
+      "expected": 57,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i150",
+      "category": "EZEE",
+      "sku": "40059593",
+      "name": "EZEE 3.2KG REF M660 P4 NF OA NEW PACK TOTAL",
+      "expected": 196,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i151",
+      "category": "EZEE",
+      "sku": "40059604",
+      "name": "GODREJ FAB 75ML SACHET M10P96 OFF NF TOTAL",
+      "expected": 39,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i152",
+      "category": "EZEE",
+      "sku": "40060220",
+      "name": "EZEENGR 500GM BOTTLES M120P24 CSD OLD AW TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i153",
+      "category": "EZEE",
+      "sku": "40060281",
+      "name": "GODREJ FAB 4LTR POUCH M425 P3 GT TOTAL",
+      "expected": 6,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i154",
+      "category": "EZEE",
+      "sku": "40060339",
+      "name": "EZEE 36G SACHT(12UX18N) M10 P216 NF 12X1 TOTAL",
+      "expected": 0.778,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i155",
+      "category": "EZEE",
+      "sku": "40060349",
+      "name": "GENTEEL 4KG POUCH M620 P3 ECOM TOTAL",
+      "expected": 50,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i156",
+      "category": "EZEE",
+      "sku": "40060536",
+      "name": "EZEE 900GM BT M225P12 50%PCR NFOA NEWPCK TOTAL",
+      "expected": 1426.083,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i157",
+      "category": "EZEE",
+      "sku": "40060648",
+      "name": "GENTEEL 2KG POUCH M340P6 FL MT PRF TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i158",
+      "category": "EZEE",
+      "sku": "40060654",
+      "name": "GENTEEL 4KG POUCH M620 P3 TL PRF TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i159",
+      "category": "EZEE",
+      "sku": "40060656",
+      "name": "GENTEEL 4KG POUCH M650 P3 FL PRF TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i160",
+      "category": "EZEE",
+      "sku": "40060739",
+      "name": "EZEE 500G M130 P24 50 % PCR TOTAL",
+      "expected": 105,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i161",
+      "category": "EZEE",
+      "sku": "40060740",
+      "name": "EZEE 250G M70 P60 50% PCR TOTAL",
+      "expected": 95,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i162",
+      "category": "EZEE",
+      "sku": "40061123",
+      "name": "GODREJ FAB FRONT LOAD900ML POUCH P12M120 TOTAL",
+      "expected": 52,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i163",
+      "category": "EZEE",
+      "sku": "40062375",
+      "name": "FAB FRONT LOAD 900ML NEW AW P12 M120 TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i164",
+      "category": "EZEE",
+      "sku": "40063469",
+      "name": "FAB FRONT LOAD 800GM NEW AW P12 M125 EC TOTAL",
+      "expected": 46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i165",
+      "category": "EZEE",
+      "sku": "40063568",
+      "name": "FAB FRONT LOAD 4LTR NEW AW P3 M599 TOTAL",
+      "expected": 149,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i166",
+      "category": "EZEE",
+      "sku": "40063576",
+      "name": "GODREJ FAB 800GM POUCH M99 P12 ECOM TOTAL",
+      "expected": 67,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i167",
+      "category": "EZEE",
+      "sku": "40063604",
+      "name": "GENTEEL TL 2KG POUCH M340 P6 NEWPRF TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i168",
+      "category": "EZEE",
+      "sku": "40063605",
+      "name": "GENTEEL 2KG POUCH M360P6 FL MT PRF TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i169",
+      "category": "EZEE",
+      "sku": "40063606",
+      "name": "GENTEEL 4KG POUCH M660 P3 TL PRF TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i170",
+      "category": "EZEE",
+      "sku": "40063607",
+      "name": "GODREJ FAB 950ML POUCH P12M99 NF V3 TOTAL",
+      "expected": 666,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i171",
+      "category": "EZEE",
+      "sku": "40063807",
+      "name": "GODREJ FAB4LTR POUCH NEW M499P3 MT NF NW TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i172",
+      "category": "EZEE",
+      "sku": "40063953",
+      "name": "GODREJ FAB 2KG MT POUCH P6M250 NF TOTAL",
+      "expected": 14,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i173",
+      "category": "EZEE",
+      "sku": "40063954",
+      "name": "GODREJ FAB 4 KG MT POUCH M499 P3 TOTAL",
+      "expected": 168,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i174",
+      "category": "GK",
+      "sku": "40018759",
+      "name": "GK FAST CARD PO10-PlyPch P480 M10NEW TOTAL",
+      "expected": 117,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i175",
+      "category": "GK",
+      "sku": "40037927",
+      "name": "GK SHAKTI MAC + 10 MAT M60 P72 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i176",
+      "category": "GK",
+      "sku": "40041205",
+      "name": "GK PA+ Po2 refill M150 P120 (F) TOTAL",
+      "expected": 0.992,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i177",
+      "category": "GK",
+      "sku": "40044093",
+      "name": "GK Fabric RollOn 8ml M85P48 CITRUS MT TOTAL",
+      "expected": 28,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i178",
+      "category": "GK",
+      "sku": "40044138",
+      "name": "GK Fabric RollOn 8ml M85P48 mildbloom MT TOTAL",
+      "expected": 2.354,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i179",
+      "category": "GK",
+      "sku": "40044139",
+      "name": "GK Fabric RollOn 8ml M85 P48 Bubblegum TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i180",
+      "category": "GK",
+      "sku": "40050373",
+      "name": "GK FLASH REFILL PO2 M165.00 P120 GTMTRNF TOTAL",
+      "expected": 0.817,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i181",
+      "category": "GK",
+      "sku": "40050423",
+      "name": "GK REFACTIV+ PO6 M495.00 P40 ECOM RNF TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i182",
+      "category": "GK",
+      "sku": "40050591",
+      "name": "GK REFACTIV+ REFILL M85.00 P240 RNF TOTAL",
+      "expected": 0.8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i183",
+      "category": "GK",
+      "sku": "40056519",
+      "name": "GK PA+ REFILL M85 P240 TFT HP TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i184",
+      "category": "GK",
+      "sku": "40056528",
+      "name": "GK FLASH 3LV+LMD M275 P36 ECOM TFT HP TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i185",
+      "category": "GK",
+      "sku": "40056536",
+      "name": "GK FLASH COMBI M105 P60 TFT HP TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i186",
+      "category": "GK",
+      "sku": "40056540",
+      "name": "GK FLASH REFILL PO4 M325 P60 ECOM TFT HP TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i187",
+      "category": "GK",
+      "sku": "40056542",
+      "name": "GK FLASH 2LV+LMD M190 P60 MT TFT HP TOTAL",
+      "expected": 1.767,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i188",
+      "category": "GK",
+      "sku": "40056651",
+      "name": "GK CHAUKAPO4 GREENSHAKTI LSC8H M12 P144 TOTAL",
+      "expected": 0.958,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i189",
+      "category": "GK",
+      "sku": "40058307",
+      "name": "GK AGARBATTI M180 P24 TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i190",
+      "category": "GK",
+      "sku": "40059327",
+      "name": "GK AGARBATTI M10(CROSS 15)P288 8 STKS TOTAL",
+      "expected": 5058,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i191",
+      "category": "GK",
+      "sku": "40060352",
+      "name": "GK FLASHLAV REFILL 45ML M85P240 RNF PCR TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i192",
+      "category": "GK",
+      "sku": "40060368",
+      "name": "GK FLASHLAVREF PO4M340P60 ECOMRNF PCR TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i193",
+      "category": "GK",
+      "sku": "40060369",
+      "name": "GK FLASH REFILL PO4M325P60ECOMRNFCAF PCR TOTAL",
+      "expected": 2.95,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i194",
+      "category": "GK",
+      "sku": "40061217",
+      "name": "GK REFACTIV+ PO6 M495P40 ECOM RNF PCR TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i195",
+      "category": "GK",
+      "sku": "40061720",
+      "name": "GK FLASHLAVREFILL PO6 M510 P40 ECOM CAF TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i196",
+      "category": "GK",
+      "sku": "40062017",
+      "name": "GK SUPER MAT 100 POUCH M225 P40 TOTAL",
+      "expected": 14,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i197",
+      "category": "GK",
+      "sku": "40063015",
+      "name": "GK FAST CARD PO10-PLYPCH P480 M10NEW DQR TOTAL",
+      "expected": 78,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i198",
+      "category": "GK",
+      "sku": "40063446",
+      "name": "GK FLASHREFILL 45ML M90 P240 RNF 50% PCR TOTAL",
+      "expected": 112,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i199",
+      "category": "GK",
+      "sku": "40063473",
+      "name": "GK REFACTIV+PO4 M360P60 RNF NEW ART PCR TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i200",
+      "category": "GK",
+      "sku": "40063476",
+      "name": "GK FLASHLAVREFILL PO4 M360 P60ECOMRNFPCR TOTAL",
+      "expected": 22,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i201",
+      "category": "GK",
+      "sku": "40063478",
+      "name": "GK FLASHREFILL PO4 M355P60 EC RNF CAF RS TOTAL",
+      "expected": 46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i202",
+      "category": "GK",
+      "sku": "40063482",
+      "name": "GK ACTIV+ REFILL M90P240 RNF PCR TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i203",
+      "category": "GK",
+      "sku": "40063484",
+      "name": "GK FLASH 3LV+LMD M290 P36 ECOM RNF PCB TOTAL",
+      "expected": 27,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i204",
+      "category": "GK",
+      "sku": "40063487",
+      "name": "GK FLASH REFILL PO2M175 P120 GTMTRNF PCR TOTAL",
+      "expected": 83,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i205",
+      "category": "GK",
+      "sku": "40063494",
+      "name": "GK FLASH COMBI M110 P60 RNF PCB TOTAL",
+      "expected": 142,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i206",
+      "category": "GK",
+      "sku": "40063537",
+      "name": "GK FLASH 2LV+LMD M199 P60 MT RNF PCB TOTAL",
+      "expected": 80,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i207",
+      "category": "GK",
+      "sku": "40063572",
+      "name": "GK ACTIV+PO2 REFILL M175P120 RNF PCR TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i208",
+      "category": "GK",
+      "sku": "40063573",
+      "name": "GK FLSHLAVREF PO2M175P120MTRNF NWART PCR TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i209",
+      "category": "GK",
+      "sku": "40063575",
+      "name": "GK FLASH LAV REFILL 45ML M90P240 RNF TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i210",
+      "category": "GK",
+      "sku": "40063597",
+      "name": "GK FLASH LAV COMBI M110 P60 RNF PCB TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i211",
+      "category": "GK",
+      "sku": "40063623",
+      "name": "GK COIL MAHA JUMBO PLAIN M47 P60 RNF HP TOTAL",
+      "expected": 35,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i212",
+      "category": "GK",
+      "sku": "40063625",
+      "name": "GK COIL MINIJUMBOPLAIN M37 P60 RNF HP TOTAL",
+      "expected": 139,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i213",
+      "category": "GK",
+      "sku": "40063653",
+      "name": "GK COIL GREENSHAKTI LSC12HR M47 P60 HP TOTAL",
+      "expected": 23,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i214",
+      "category": "GK",
+      "sku": "40063659",
+      "name": "GK COIL ADV LOWSMOKE 12HR M47 P60 HP TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i215",
+      "category": "GK",
+      "sku": "40064103",
+      "name": "GK ACTIV+PO2 REFILL M180P120 RNFPCR OT TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i216",
+      "category": "GK",
+      "sku": "40064104",
+      "name": "GK FLASH REFIL PO2M180 P120 MTRNF PCR OT TOTAL",
+      "expected": 30,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i217",
+      "category": "GK",
+      "sku": "40064105",
+      "name": "GKFLSHLAVREF PO2M180P120 RNF PCR OT TOTAL",
+      "expected": 35,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i218",
+      "category": "GP",
+      "sku": "40028849",
+      "name": "GP KeratinCrèmFRW 1000 ml MRP 25000 PS 6 TOTAL",
+      "expected": 0.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i219",
+      "category": "GP",
+      "sku": "40036383",
+      "name": "GP KeratinCrème 1000ml MRP25000 PS6 NEW TOTAL",
+      "expected": 4.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i220",
+      "category": "GP",
+      "sku": "40036742",
+      "name": "*GPProbioHoneyMoistShamp250ml M500 P24 TOTAL",
+      "expected": 0.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i221",
+      "category": "GP",
+      "sku": "40036752",
+      "name": "*GPProbioKeratnReviveSham250mlM500P24 TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i222",
+      "category": "GP",
+      "sku": "40037310",
+      "name": "GPProbioQuinoaSmootMask 200g M600 P12 TOTAL",
+      "expected": 35,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i223",
+      "category": "GP",
+      "sku": "40037319",
+      "name": "GP Probio HoneyMoistreMask 200g M600 P12 TOTAL",
+      "expected": 23.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i224",
+      "category": "GP",
+      "sku": "40037320",
+      "name": "GP Probio KeratinRevivMask200gM600 P12 TOTAL",
+      "expected": 17.417,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i225",
+      "category": "GP",
+      "sku": "40037573",
+      "name": "GP Probio HoneyMoistreMask200gM600P12FRW TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i226",
+      "category": "GP",
+      "sku": "40037603",
+      "name": "*GPProbioHoneyMoistShamp250mlM500P24FRW TOTAL",
+      "expected": 1.583,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i227",
+      "category": "GP",
+      "sku": "40037620",
+      "name": "GP probio KeratinRevivMask200gM600P12FRW TOTAL",
+      "expected": 1.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i228",
+      "category": "GP",
+      "sku": "40037630",
+      "name": "GPProbioQuinoaSmootMask200g M600 P12 FRW TOTAL",
+      "expected": 0.417,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i229",
+      "category": "GP",
+      "sku": "40039330",
+      "name": "GP Blonde Fix PL 400 g MRP 1300 P9 TOTAL",
+      "expected": 0.444,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i230",
+      "category": "GP",
+      "sku": "40039340",
+      "name": "*GPSpaSystemNorishingShmpo1000ml M900 P9 TOTAL",
+      "expected": 6.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i231",
+      "category": "GP",
+      "sku": "40039341",
+      "name": "GP Blonde Fix PL 400 g MRP 1300 P9FRW TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i232",
+      "category": "GP",
+      "sku": "40039359",
+      "name": "GP Dimension Dev 20Vol 1000ml M800 P9 TOTAL",
+      "expected": 41,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i233",
+      "category": "GP",
+      "sku": "40039363",
+      "name": "GP AIM ShineSpray120g/200mlMRP500PS12FRW TOTAL",
+      "expected": 3.997,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i234",
+      "category": "GP",
+      "sku": "40039364",
+      "name": "GP AIM Shine Spray 120g/200ml MRP500PS12 TOTAL",
+      "expected": 30.254,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i235",
+      "category": "GP",
+      "sku": "40039417",
+      "name": "GP Dimension Dev 30Vol 1000ml M800 P9 TOTAL",
+      "expected": 0.556,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i236",
+      "category": "GP",
+      "sku": "40039434",
+      "name": "GP Dimension Dev 20Vol 1000ml M800 P9FRW TOTAL",
+      "expected": 6.444,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i237",
+      "category": "GP",
+      "sku": "40039438",
+      "name": "*GPSpaSystemNorishingShmpo1000mlM900P9fr TOTAL",
+      "expected": 0.278,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i238",
+      "category": "GP",
+      "sku": "40041318",
+      "name": "GP Dimension Shade 7G M410 70g P24 TOTAL",
+      "expected": 3.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i239",
+      "category": "GP",
+      "sku": "40041319",
+      "name": "GP Dimension Shade 4G M410 70g P24 TOTAL",
+      "expected": 5.083,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i240",
+      "category": "GP",
+      "sku": "40041320",
+      "name": "GP Dimension Shade 4.2 M410 70g P24 TOTAL",
+      "expected": 7.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i241",
+      "category": "GP",
+      "sku": "40041321",
+      "name": "GP Dimension Shade 6.52 M410 70g P24 TOTAL",
+      "expected": 4.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i242",
+      "category": "GP",
+      "sku": "40041322",
+      "name": "GP Dimension Shade 5.35 M410 70g P24 TOTAL",
+      "expected": 3.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i243",
+      "category": "GP",
+      "sku": "40041323",
+      "name": "GP Dimension Shade 5.3 M410 70g P24 TOTAL",
+      "expected": 4.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i244",
+      "category": "GP",
+      "sku": "40041324",
+      "name": "GP Dimension Shade 6.17 M410 70g P24 TOTAL",
+      "expected": 7.583,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i245",
+      "category": "GP",
+      "sku": "40041327",
+      "name": "GP Dimension Shade8 M410 70g P24 TOTAL",
+      "expected": 1.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i246",
+      "category": "GP",
+      "sku": "40041330",
+      "name": "GP Dimension Shade 5 M410 70g P24 TOTAL",
+      "expected": 50,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i247",
+      "category": "GP",
+      "sku": "40041331",
+      "name": "GP Dimension Shade 6.34 M410 70g P24 TOTAL",
+      "expected": 4.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i248",
+      "category": "GP",
+      "sku": "40041332",
+      "name": "GP Dimension Shade 5.1 M410 70g P24 TOTAL",
+      "expected": 4.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i249",
+      "category": "GP",
+      "sku": "40041333",
+      "name": "GP Dimension Shade 4.3 M410 70g P24 TOTAL",
+      "expected": 4.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i250",
+      "category": "GP",
+      "sku": "40041336",
+      "name": "GP Dimension Shade 3 M410 70g P24 TOTAL",
+      "expected": 37.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i251",
+      "category": "GP",
+      "sku": "40041337",
+      "name": "GP Dimension Shade 9.1 M410 70g P24 TOTAL",
+      "expected": 5.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i252",
+      "category": "GP",
+      "sku": "40041339",
+      "name": "GP Dimension Shade 1 M410 70g P24 TOTAL",
+      "expected": 6.958,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i253",
+      "category": "GP",
+      "sku": "40041340",
+      "name": "GP Dimension Shade 6 M410 70g P24 TOTAL",
+      "expected": 2.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i254",
+      "category": "GP",
+      "sku": "40041341",
+      "name": "GP Dimension Shade 4 M410 70g P24 TOTAL",
+      "expected": 96,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i255",
+      "category": "GP",
+      "sku": "40041342",
+      "name": "GP Dimension Shade 7.11 M410 70g P24 TOTAL",
+      "expected": 4.625,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i256",
+      "category": "GP",
+      "sku": "40041343",
+      "name": "GP Dimension Shade 5.62 M410 70g P24 TOTAL",
+      "expected": 3.625,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i257",
+      "category": "GP",
+      "sku": "40041344",
+      "name": "GP Dimension Shade 6.62 M410 70g P24 TOTAL",
+      "expected": 3.708,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i258",
+      "category": "GP",
+      "sku": "40041345",
+      "name": "GP Dimension Shade 4.56 M410 70g P24 TOTAL",
+      "expected": 0.083,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i259",
+      "category": "GP",
+      "sku": "40041347",
+      "name": "GP ColourPlay Shade 7.43 70g M370P24 TOTAL",
+      "expected": 7.79,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i260",
+      "category": "GP",
+      "sku": "40041348",
+      "name": "GP Colour Play Shade 7.3 70g M370P24 TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i261",
+      "category": "GP",
+      "sku": "40041349",
+      "name": "GP ColourPlay Shade 11.6 70g M370P24 TOTAL",
+      "expected": 3.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i262",
+      "category": "GP",
+      "sku": "40041355",
+      "name": "GP Dimension Shade 8.83 M410 70g P24 TOTAL",
+      "expected": 0.417,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i263",
+      "category": "GP",
+      "sku": "40041356",
+      "name": "GPColour PlayShade 11.26 70g M370 P24 TOTAL",
+      "expected": 3.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i264",
+      "category": "GP",
+      "sku": "40041357",
+      "name": "GP ColourPlay Shade 8.31 70g M370P24 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i265",
+      "category": "GP",
+      "sku": "40041365",
+      "name": "GP Dimension Shade 9.33 M410 70g P24 TOTAL",
+      "expected": 3.708,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i266",
+      "category": "GP",
+      "sku": "40041489",
+      "name": "GP ProbKRShineSerum110ml M375 P24FRW TOTAL",
+      "expected": 0.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i267",
+      "category": "GP",
+      "sku": "40042079",
+      "name": "GP Probio HM Spray Cond 110ml M375 P24 TOTAL",
+      "expected": 0.625,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i268",
+      "category": "GP",
+      "sku": "40042418",
+      "name": "GP Botosmooth 1000g MRP20000 PS6 TOTAL",
+      "expected": 10.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i269",
+      "category": "GP",
+      "sku": "40042448",
+      "name": "GP Botosmooth 1000g MRP20000 PS6 FRW TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i270",
+      "category": "GP",
+      "sku": "40043376",
+      "name": "GP Probio KeratinRevivMssk200gM600 P12EC TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i271",
+      "category": "GP",
+      "sku": "40043594",
+      "name": "GP Dimension Shade 4G M410 70g P24 Frw TOTAL",
+      "expected": 0.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i272",
+      "category": "GP",
+      "sku": "40043624",
+      "name": "GP Dimension Shade 7G M410 70g P24 Frw TOTAL",
+      "expected": 0.792,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i273",
+      "category": "GP",
+      "sku": "40043636",
+      "name": "GP COLOURPLAY SHADE 8.31 70G M370P24 FRW TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i274",
+      "category": "GP",
+      "sku": "40043639",
+      "name": "GP Dimension Shade 5.35 M410 70g P24 Frw TOTAL",
+      "expected": 0.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i275",
+      "category": "GP",
+      "sku": "40043640",
+      "name": "GP Dimension Shade 3 M410 70g P24 Frw TOTAL",
+      "expected": 4.542,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i276",
+      "category": "GP",
+      "sku": "40043641",
+      "name": "GP Dimension Shade 4.2 M410 70g P24 Frw TOTAL",
+      "expected": 0.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i277",
+      "category": "GP",
+      "sku": "40043645",
+      "name": "GP Dimension Shade 9.1 M410 70g P24 Frw TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i278",
+      "category": "GP",
+      "sku": "40043649",
+      "name": "GP Dimension Shade 1 M410 70g P24 Frw TOTAL",
+      "expected": 0.875,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i279",
+      "category": "GP",
+      "sku": "40043650",
+      "name": "GP Color Play Shade 1 M370 70g P24 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i280",
+      "category": "GP",
+      "sku": "40043652",
+      "name": "GP COLOUR PLAY SHADE 7.3 70G M370P24 FRW TOTAL",
+      "expected": 0.375,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i281",
+      "category": "GP",
+      "sku": "40043653",
+      "name": "GP Dimension Shade 5.1 M410 70g P24 Frw TOTAL",
+      "expected": 0.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i282",
+      "category": "GP",
+      "sku": "40043654",
+      "name": "GP Color Play Shade 3 M370 70g P24 FRW TOTAL",
+      "expected": 0.417,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i283",
+      "category": "GP",
+      "sku": "40043655",
+      "name": "GP Dimension Shade 5 M410 70g P24 Frw TOTAL",
+      "expected": 0.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i284",
+      "category": "GP",
+      "sku": "40043658",
+      "name": "GP Dimension Shade 6 M410 70g P24 Frw TOTAL",
+      "expected": 2.458,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i285",
+      "category": "GP",
+      "sku": "40043659",
+      "name": "GP Dimension Shade 6.52 M410 70g P24 Frw TOTAL",
+      "expected": 3.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i286",
+      "category": "GP",
+      "sku": "40043660",
+      "name": "GP Dimension Shade 4 M410 70g P24 Frw TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i287",
+      "category": "GP",
+      "sku": "40043661",
+      "name": "GP Dimension Shade 7.11 M410 70g P24 Frw TOTAL",
+      "expected": 0.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i288",
+      "category": "GP",
+      "sku": "40043662",
+      "name": "GP Dimension Shade 5.3 M410 70g P24 Frw TOTAL",
+      "expected": 1.416,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i289",
+      "category": "GP",
+      "sku": "40043663",
+      "name": "GP Dimension Shade 6.34 M410 70g P24 Frw TOTAL",
+      "expected": 2.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i290",
+      "category": "GP",
+      "sku": "40043666",
+      "name": "GP Dimension Shade 6.62 M410 70g P24 Frw TOTAL",
+      "expected": 2.708,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i291",
+      "category": "GP",
+      "sku": "40043669",
+      "name": "GP Dimension Shade 6.17 M410 70g P24 Frw TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i292",
+      "category": "GP",
+      "sku": "40043670",
+      "name": "GP Dimension Shade 8.83 M410 70g P24 Frw TOTAL",
+      "expected": 0.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i293",
+      "category": "GP",
+      "sku": "40043671",
+      "name": "GP Color Play Shade 3 M370 70g P24 TOTAL",
+      "expected": 0.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i294",
+      "category": "GP",
+      "sku": "40043675",
+      "name": "GP Color Play Shade 6 M370 70g P24 FRW TOTAL",
+      "expected": 1.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i295",
+      "category": "GP",
+      "sku": "40043676",
+      "name": "GP Dimension Shade8 M410 70g P24 Frw TOTAL",
+      "expected": 0.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i296",
+      "category": "GP",
+      "sku": "40043677",
+      "name": "GP Dimension Shade 5.62 M410 70g P24 Frw TOTAL",
+      "expected": 0.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i297",
+      "category": "GP",
+      "sku": "40043678",
+      "name": "GP Dimension Shade 4.56 M410 70g P24 Frw TOTAL",
+      "expected": 0.625,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i298",
+      "category": "GP",
+      "sku": "40043679",
+      "name": "GP Color Play Shade 6 M370 70g P24 TOTAL",
+      "expected": 1.583,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i299",
+      "category": "GP",
+      "sku": "40043682",
+      "name": "GP Dimension Shade 9.33 M410 70g P24 Frw TOTAL",
+      "expected": 1.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i300",
+      "category": "GP",
+      "sku": "40043683",
+      "name": "GPCOLOURPLAYSHADE 11.26 70G M370 P24 FRW TOTAL",
+      "expected": 0.792,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i301",
+      "category": "GP",
+      "sku": "40043687",
+      "name": "GP Dimension Shade 4.3 M410 70g P24 Frw TOTAL",
+      "expected": 1.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i302",
+      "category": "GP",
+      "sku": "40043688",
+      "name": "GP COLOURPLAY SHADE 7.43 70G M370P24 FRW TOTAL",
+      "expected": 0.46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i303",
+      "category": "GP",
+      "sku": "40049872",
+      "name": "GP Dimension Shade 5G M410 70g P24 Frw TOTAL",
+      "expected": 1.375,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i304",
+      "category": "GP",
+      "sku": "40049887",
+      "name": "GP Dimension Shade 4.26 M410 70g P24 TOTAL",
+      "expected": 4.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i305",
+      "category": "GP",
+      "sku": "40049901",
+      "name": "GP Dimension Shade 4.26 M410 70g P24 Frw TOTAL",
+      "expected": 0.583,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i306",
+      "category": "GP",
+      "sku": "40049902",
+      "name": "GP Dimension Shade 5G M410 70g P24 TOTAL",
+      "expected": 7.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i307",
+      "category": "GP",
+      "sku": "40050003",
+      "name": "GPSmoothRenewMask200g MRP1200 PS 12FRW TOTAL",
+      "expected": 21.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i308",
+      "category": "GP",
+      "sku": "40050017",
+      "name": "*GPKeratRepairShmp250mlMRP1200PS24FRW TOTAL",
+      "expected": 1.02,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i309",
+      "category": "GP",
+      "sku": "40050020",
+      "name": "GP Color Play Devl 30 Vol 1000ml M500 P9 TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i310",
+      "category": "GP",
+      "sku": "40050024",
+      "name": "GP KeratinRepairMask 200gm MRP1200PS12FR TOTAL",
+      "expected": 2.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i311",
+      "category": "GP",
+      "sku": "40050040",
+      "name": "GP KeratnReprMask 500 g MRP 2200 PS 6 TOTAL",
+      "expected": 21.834,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i312",
+      "category": "GP",
+      "sku": "40050071",
+      "name": "*GPProbioHoneyMoistShamp1000mlM1200 P9 TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i313",
+      "category": "GP",
+      "sku": "40050072",
+      "name": "GPProbioQuinoaSmoothMsk 500g M1000 P6 TOTAL",
+      "expected": 19.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i314",
+      "category": "GP",
+      "sku": "40050080",
+      "name": "*GPProbioKeratinRevivSham1000mlM1200 P9 TOTAL",
+      "expected": 13.389,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i315",
+      "category": "GP",
+      "sku": "40050081",
+      "name": "*GP Clarifying Shampo 1000ml MRP1400 PS9 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i316",
+      "category": "GP",
+      "sku": "40050083",
+      "name": "GPMoisRechrgCondtionr 1000g MRP2100 PS9 TOTAL",
+      "expected": 1.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i317",
+      "category": "GP",
+      "sku": "40050087",
+      "name": "*GPProbioQuinoaSmothSham1000mlM1200 P9 TOTAL",
+      "expected": 6.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i318",
+      "category": "GP",
+      "sku": "40050088",
+      "name": "GPProbioHoneyMoistreMask 500g M1000 P6 TOTAL",
+      "expected": 1.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i319",
+      "category": "GP",
+      "sku": "40050090",
+      "name": "GP KeratinRepairMask 200gm MRP1200 PS12 TOTAL",
+      "expected": 23.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i320",
+      "category": "GP",
+      "sku": "40050097",
+      "name": "*GPProbioQuinoaSmothSham1000mlM1200P9FRW TOTAL",
+      "expected": 1.722,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i321",
+      "category": "GP",
+      "sku": "40050098",
+      "name": "GPMoisRechrgConditr 1000g MRP2100 PS9FRW TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i322",
+      "category": "GP",
+      "sku": "40050099",
+      "name": "GP MoisRechrgConditner 250g MRP1200 PS24 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i323",
+      "category": "GP",
+      "sku": "40050100",
+      "name": "GP Argan Oil 100ml MRP1200 P12 TOTAL",
+      "expected": 19.583,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i324",
+      "category": "GP",
+      "sku": "40050101",
+      "name": "GPSmoothRenewMask500gMRP2200 PS 6 TOTAL",
+      "expected": 6,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i325",
+      "category": "GP",
+      "sku": "40050102",
+      "name": "*GPKeratRepairShmpo250mlMRP1200PS24 TOTAL",
+      "expected": 2.147,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i326",
+      "category": "GP",
+      "sku": "40050104",
+      "name": "GPProbioKeratinReviveMsk500g M1000 P6FRW TOTAL",
+      "expected": 0.767,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i327",
+      "category": "GP",
+      "sku": "40050105",
+      "name": "GPProbioKertnRevivMsk 500g M1000 P6 TOTAL",
+      "expected": 0.9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i328",
+      "category": "GP",
+      "sku": "40050110",
+      "name": "GP Acai Oil 100ml MRP1200 PS12 TOTAL",
+      "expected": 7.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i329",
+      "category": "GP",
+      "sku": "40050111",
+      "name": "GPProbioQuinoaSmoothMsk 500g M1000 P6FRW TOTAL",
+      "expected": 0.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i330",
+      "category": "GP",
+      "sku": "40050112",
+      "name": "*GPSmoothRenewShampoo250mlMRP1200PS24 TOTAL",
+      "expected": 0.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i331",
+      "category": "GP",
+      "sku": "40050113",
+      "name": "GPSmoothRenewMask200g MRP1200 PS 12 TOTAL",
+      "expected": 1.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i332",
+      "category": "GP",
+      "sku": "40050114",
+      "name": "*GPProbioKeratinRevivSham1000mlM1200P9fr TOTAL",
+      "expected": 0.278,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i333",
+      "category": "GP",
+      "sku": "40050115",
+      "name": "*GPKeraRpairShampo1000mlMRP2100PS9FRW TOTAL",
+      "expected": 0.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i334",
+      "category": "GP",
+      "sku": "40050116",
+      "name": "*GPProbioHoneyMoistShamp1000mlM1200P9FRW TOTAL",
+      "expected": 0.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i335",
+      "category": "GP",
+      "sku": "40050125",
+      "name": "GPProbioHoneyMoistreMask500g M1000 P6FRW TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i336",
+      "category": "GP",
+      "sku": "40050127",
+      "name": "GP KeratnReprMask 500 g MRP 2200 PS 6FRW TOTAL",
+      "expected": 0.499,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i337",
+      "category": "GP",
+      "sku": "40050170",
+      "name": "GPDark brown Red reflct 4.670G M370P24FW TOTAL",
+      "expected": 0.025,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i338",
+      "category": "GP",
+      "sku": "40050172",
+      "name": "GPDarkBrwn wthBrwnreflct 4.8 70G M370P24 TOTAL",
+      "expected": 0.458,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i339",
+      "category": "GP",
+      "sku": "40050186",
+      "name": "GPColorPlayShade Blonde 7 70G M370P24 TOTAL",
+      "expected": 2.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i340",
+      "category": "GP",
+      "sku": "40050195",
+      "name": "GPDark brown Red reflect 4.670G M370 P24 TOTAL",
+      "expected": 5.391,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i341",
+      "category": "GP",
+      "sku": "40050196",
+      "name": "GPColorPlayShade Blonde 7 70G M370P24FRW TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i342",
+      "category": "GP",
+      "sku": "40050208",
+      "name": "GPDarkBrwn wthBrwnreflct4.870GM370P24FRW TOTAL",
+      "expected": 0.458,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i343",
+      "category": "GP",
+      "sku": "40050209",
+      "name": "GPDrkBlnd wth Brwn Reflc 6.870G M370 P24 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i344",
+      "category": "GP",
+      "sku": "40050540",
+      "name": "GPSPASYSSMOOTH&SHINEMASK 500G M800.00 P6 TOTAL",
+      "expected": 42,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i345",
+      "category": "GP",
+      "sku": "40050545",
+      "name": "GPSPASYSNRSHRPAIRMSK 500G M800.00 P6 TOTAL",
+      "expected": 74.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i346",
+      "category": "GP",
+      "sku": "40050599",
+      "name": "GPPROBIOQUNSHMPDEFRIZ 110ML M400 P24 TOTAL",
+      "expected": 2.458,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i347",
+      "category": "GP",
+      "sku": "40056144",
+      "name": "GP PROBKRSHINESERUM110ML M375 P24 FRW TOTAL",
+      "expected": 0.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i348",
+      "category": "GP",
+      "sku": "40056220",
+      "name": "GP PROBKRSHINESERUM110ML M375P24 TOTAL",
+      "expected": 0.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i349",
+      "category": "GP",
+      "sku": "40056221",
+      "name": "GP STRAIGHT NEUTRALIZER 500 ML M550 P18 TOTAL",
+      "expected": 14.722000000000001,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i350",
+      "category": "GP",
+      "sku": "40056222",
+      "name": "GP STRAIGHT INTENSE 500ML M1050 P18 TOTAL",
+      "expected": 8.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i351",
+      "category": "GP",
+      "sku": "40056223",
+      "name": "GPSTRAIGHT MILD 500ML M1050 P18 TOTAL",
+      "expected": 13,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i352",
+      "category": "GP",
+      "sku": "40056546",
+      "name": "GP STRAIGHT NEUTRALZR 500ML M550 P18 FRW TOTAL",
+      "expected": 1.278,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i353",
+      "category": "GP",
+      "sku": "40056559",
+      "name": "GP STRAIGHT INTENSE 500ML M1050 P18 FRW TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i354",
+      "category": "GP",
+      "sku": "40056991",
+      "name": "GPKERAKRSHMP&MASKCOMBO60MLM700P18 TOTAL",
+      "expected": 5.7780000000000005,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i355",
+      "category": "GP",
+      "sku": "40056992",
+      "name": "GPSTRAIGHT MILD 500ML M1050 P18 FRW TOTAL",
+      "expected": 2.223,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i356",
+      "category": "GP",
+      "sku": "40057084",
+      "name": "GPCP9.26VRYLGHTBLNRDIRD M370 70G P24 TOTAL",
+      "expected": 3.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i357",
+      "category": "GP",
+      "sku": "40057095",
+      "name": "GPCP4.26BRWNIRDSCNT RED M370 70G P24 TOTAL",
+      "expected": 3.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i358",
+      "category": "GP",
+      "sku": "40057096",
+      "name": "GPCP12.13VRYLGTBLNDBEIG M370 70G P24 TOTAL",
+      "expected": 4.083,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i359",
+      "category": "GP",
+      "sku": "40057097",
+      "name": "GPCP12.7VRYLGHTBLDE MAT M370 70G P24 TOTAL",
+      "expected": 5.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i360",
+      "category": "GP",
+      "sku": "40057098",
+      "name": "GPCP7.11BLND INTENSE ASH M370 70G P24 TOTAL",
+      "expected": 7.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i361",
+      "category": "GP",
+      "sku": "40057270",
+      "name": "GPCP4.26BRWNIRDSCNT RED M370 70G P24 FRW TOTAL",
+      "expected": 0.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i362",
+      "category": "GP",
+      "sku": "40057281",
+      "name": "GPCP12.1VRYLIGHTBLNDASH M370 70G P24 TOTAL",
+      "expected": 0.75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i363",
+      "category": "GP",
+      "sku": "40057282",
+      "name": "GPCP7.33BLND INTENSE GLD M370 70G P24 TOTAL",
+      "expected": 8.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i364",
+      "category": "GP",
+      "sku": "40057283",
+      "name": "GPCP6.62DRKBLNDRED IRDS M370 70G P24 TOTAL",
+      "expected": 1.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i365",
+      "category": "GP",
+      "sku": "40057285",
+      "name": "GP CP 4.3 BRWN WITH GLD M370 70G P24 TOTAL",
+      "expected": 5.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i366",
+      "category": "GP",
+      "sku": "40057286",
+      "name": "GPCP6.13DRKBLND ASH GLD M370 70G P24 TOTAL",
+      "expected": 1.875,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i367",
+      "category": "GP",
+      "sku": "40057289",
+      "name": "GPCP12.7VRYLGHTBLDE MAT M370 70G P24 FRW TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i368",
+      "category": "GP",
+      "sku": "40057304",
+      "name": "GPCP7.33BLNDINTENSE GLD M370 70G P24 FRW TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i369",
+      "category": "GP",
+      "sku": "40057306",
+      "name": "GPCP12.1VRYLIGHTBLNDASH M370 70G P24 FRW TOTAL",
+      "expected": 0.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i370",
+      "category": "GP",
+      "sku": "40057664",
+      "name": "GPCP6.66BLNDINTENSE RED M370 70G P24 FRW TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i371",
+      "category": "GP",
+      "sku": "40057665",
+      "name": "GPCP6.66BLND INTENSE RED M370 70G P24 TOTAL",
+      "expected": 3.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i372",
+      "category": "GP",
+      "sku": "40057858",
+      "name": "GP BOTOSMOOTH 120GM M2950P36 TOTAL",
+      "expected": 5.306,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i373",
+      "category": "GP",
+      "sku": "40059179",
+      "name": "GP PROBIO HMSPRAYCOND 110ML M375 P24 FRW TOTAL",
+      "expected": 0.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i374",
+      "category": "GP",
+      "sku": "40059313",
+      "name": "GPPROBIOQUNDEFRIZ CRM 110ML M400 P24 FRW TOTAL",
+      "expected": 0.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i375",
+      "category": "GP",
+      "sku": "40059315",
+      "name": "GP BOTOSMOOTH 120GM M2950 P36 FRW TOTAL",
+      "expected": 0.472,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i376",
+      "category": "GP",
+      "sku": "40059577",
+      "name": "GP PROBIO KERATINREVIVMSK 200GM M600 P12 TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i377",
+      "category": "GP",
+      "sku": "40059612",
+      "name": "GPPROBIOKERTNREVIVMSK 500GM M1000 P6 TOTAL",
+      "expected": 26,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i378",
+      "category": "GP",
+      "sku": "40059614",
+      "name": "GPPROBIOQUNDEFRIZ CRM 110GM M400 P24 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i379",
+      "category": "GP",
+      "sku": "40059747",
+      "name": "GPKERA KR SHMP&MSKCOMB 60ML M700 P18 FRW TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i380",
+      "category": "GP",
+      "sku": "40059847",
+      "name": "GPPROBIOKRSHINE SERUM 110ML M299 P24 TOTAL",
+      "expected": 42.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i381",
+      "category": "GP",
+      "sku": "40059848",
+      "name": "GPPROBIOKRSHINE SERUM 110ML M299 P24 FRW TOTAL",
+      "expected": 12,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i382",
+      "category": "GP",
+      "sku": "40060380",
+      "name": "GPSPASYSTEMNORISHINGSHMPO 1000ML M800 P9 TOTAL",
+      "expected": 6.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i383",
+      "category": "GP",
+      "sku": "40060396",
+      "name": "GP KERACARE REPAIRSHMPO 250ML M1050 P24 TOTAL",
+      "expected": 26,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i384",
+      "category": "GP",
+      "sku": "40060397",
+      "name": "GP SMOOTHRENEWSHAMPOO 1000ML M1850 P9 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i385",
+      "category": "GP",
+      "sku": "40060398",
+      "name": "GP MOISTRECHAGESHAMPO 1000ML M1850 P9 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i386",
+      "category": "GP",
+      "sku": "40060399",
+      "name": "GP KERAREPAIRSHAMPOO 1000ML M1850 P9 TOTAL",
+      "expected": 32,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i387",
+      "category": "GP",
+      "sku": "40060400",
+      "name": "GP CLARIFYING SHAMPO 1000ML M1250 P9 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i388",
+      "category": "GP",
+      "sku": "40060403",
+      "name": "GPPROBIOHONEYMOISTSHAMP250ML M450 P24 TOTAL",
+      "expected": 20.083,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i389",
+      "category": "GP",
+      "sku": "40060405",
+      "name": "GPPROBIOQUINOASMOTHSHAM1000ML M1050 P9 TOTAL",
+      "expected": 16.222,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i390",
+      "category": "GP",
+      "sku": "40060406",
+      "name": "GPPROBIOKERATREVIVSHAM1000ML M1050 P9 TOTAL",
+      "expected": 22.278,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i391",
+      "category": "GP",
+      "sku": "40060407",
+      "name": "GPPROBIOHONEYMOISTSHAMP 1000ML M1050 P9 TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i392",
+      "category": "GP",
+      "sku": "40060415",
+      "name": "GPPROBIOHONEYMOISTSHAM1000ML M1050 P9FRW TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i393",
+      "category": "GP",
+      "sku": "40060416",
+      "name": "GPPROBIOKERATREVIVSHAM1000ML M1050 P9FRW TOTAL",
+      "expected": 1.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i394",
+      "category": "GP",
+      "sku": "40060417",
+      "name": "GPSPASYSTEMNORSHNGSHMPO1000ML M800P9 FRW TOTAL",
+      "expected": 0.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i395",
+      "category": "GP",
+      "sku": "40060420",
+      "name": "GPPROBIOHONEYMOISTSHAMP250ML M450 P24FRW TOTAL",
+      "expected": 1.042,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i396",
+      "category": "GP",
+      "sku": "40060456",
+      "name": "GPPROBIOQUINOASMOSHAMPO250ML M450 P24 TOTAL",
+      "expected": 14,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i397",
+      "category": "GP",
+      "sku": "40060461",
+      "name": "GPPROBIOQUINOASMOSHAMPO250ML M450 P24FRW TOTAL",
+      "expected": 1.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i398",
+      "category": "GP",
+      "sku": "40062206",
+      "name": "GP NEW COLORPLAYSHADE 5 M370 70G P24 FRW TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i399",
+      "category": "GP",
+      "sku": "40062209",
+      "name": "GP NEW COLOR PLAY SHADE 5 M370 70G P24 TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i400",
+      "category": "HIT",
+      "sku": "40034354",
+      "name": "HIT CIK 125ML MRP75 P90 TOTAL",
+      "expected": 101.589,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i401",
+      "category": "HIT",
+      "sku": "40037209",
+      "name": "HIT Rat Glue 50g MRP120 P50 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i402",
+      "category": "HIT",
+      "sku": "40037210",
+      "name": "HIT Rat Glue 25g MRP60 P100 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i403",
+      "category": "HIT",
+      "sku": "40038918",
+      "name": "HIT CIK 200ML M99 P60 L TOTAL",
+      "expected": 0,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i404",
+      "category": "HIT",
+      "sku": "40050411",
+      "name": "HIT ANTI ROACH M199.00 P30 TOTAL",
+      "expected": 188,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i405",
+      "category": "HIT",
+      "sku": "40050877",
+      "name": "HIT CHALK M20 P360 TOTAL",
+      "expected": 129,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i406",
+      "category": "HIT",
+      "sku": "40056378",
+      "name": "HIT ANTI ROACH 15G M99 P96 TOTAL",
+      "expected": 67,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i407",
+      "category": "HIT",
+      "sku": "40056402",
+      "name": "HIT FIK 700ML M375 P25 ECOM 0.2MM NEW H TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i408",
+      "category": "HIT",
+      "sku": "40057380",
+      "name": "HIT CIK 200ML M105 P60 0.18MM NEW L 33% TOTAL",
+      "expected": 0.95,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i409",
+      "category": "HIT",
+      "sku": "40057707",
+      "name": "HIT FIK 400ML M180 P36 0.18 20%MFTVALPRO TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i410",
+      "category": "HIT",
+      "sku": "40057845",
+      "name": "HIT FIK 125ML M85 P90 NEW L MFT TOTAL",
+      "expected": 0,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i411",
+      "category": "HIT",
+      "sku": "40058042",
+      "name": "HIT FIK 625ML M250P25 0.18 28% TFT PROMO TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i412",
+      "category": "HIT",
+      "sku": "40058043",
+      "name": "HIT FIK LIME 700ML M360 P25 ECOM 0.2 MFT TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i413",
+      "category": "HIT",
+      "sku": "40058047",
+      "name": "HIT CIK 400ML M189 P36 0.18 TOTAL",
+      "expected": 0.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i414",
+      "category": "HIT",
+      "sku": "40058392",
+      "name": "HIT FIK 700ML M300 P25 ECOM 0.2MM NH TFT TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i415",
+      "category": "HIT",
+      "sku": "40059139",
+      "name": "HIT CIK 700ML M315 P25 RH 20% ECOM TOTAL",
+      "expected": 40,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i416",
+      "category": "HIT",
+      "sku": "40059140",
+      "name": "HIT CIK 200ML M99 P60 0.18MM NEW L RH33% TOTAL",
+      "expected": 193.917,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i417",
+      "category": "HIT",
+      "sku": "40059264",
+      "name": "HIT CIK 625ML M260 P25 0.18 RH 25% TOTAL",
+      "expected": 0.36,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i418",
+      "category": "HIT",
+      "sku": "40059301",
+      "name": "HIT FIK 625ML M250P25 .18MM 28% MFT NEW TOTAL",
+      "expected": 58,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i419",
+      "category": "HIT",
+      "sku": "40059302",
+      "name": "HIT FIK 200ML M115P60 CAN .18MM MFT NEW TOTAL",
+      "expected": 15.8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i420",
+      "category": "HIT",
+      "sku": "40059534",
+      "name": "HIT RAT KILL M30 P360 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i421",
+      "category": "HIT",
+      "sku": "40059764",
+      "name": "HIT RATREP M450 P12 TOTAL",
+      "expected": 29,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i422",
+      "category": "HIT",
+      "sku": "40060872",
+      "name": "HIT FIK LIME 200ML M150P60 0.18 MFT RH TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i423",
+      "category": "HIT",
+      "sku": "40061203",
+      "name": "HIT FIK RACQUET REGULARM499P12INDIANECOM TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i424",
+      "category": "HIT",
+      "sku": "40062833",
+      "name": "HIT CIK 700ML M325 P25 RH 20% ECOM TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i425",
+      "category": "HIT",
+      "sku": "40062845",
+      "name": "HIT CIK 400ML M195 P36 0.18 TOTAL",
+      "expected": 249,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i426",
+      "category": "HIT",
+      "sku": "40062936",
+      "name": "HIT FIK RACQUET M499 P12- NEW PCBA TOTAL",
+      "expected": 13,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i427",
+      "category": "HIT",
+      "sku": "40063045",
+      "name": "HIT FIK 200ML M125P60 CAN .18MM MFT NEW TOTAL",
+      "expected": 118,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i428",
+      "category": "HIT",
+      "sku": "40063474",
+      "name": "HIT CIK 625ML M280 P25 0.18 RH 25% TOTAL",
+      "expected": 211,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i429",
+      "category": "HIT",
+      "sku": "40063481",
+      "name": "HIT FIK LIME 200ML M160P60 0.18 MFT RH TOTAL",
+      "expected": 38,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i430",
+      "category": "HIT",
+      "sku": "40063483",
+      "name": "HIT CIK 200ML M110 P60 0.18MM NEW L 33% TOTAL",
+      "expected": 136,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i431",
+      "category": "HIT",
+      "sku": "40063485",
+      "name": "HIT FIK LIME 625ML M375P25 0.18MM MFT RH TOTAL",
+      "expected": 68,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i432",
+      "category": "HIT",
+      "sku": "40063486",
+      "name": "HIT FIK LIME 400ML M270 P36 0.18 20%MFT TOTAL",
+      "expected": 33,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i433",
+      "category": "HIT",
+      "sku": "40063488",
+      "name": "HIT FIK 700ML M400 P25 ECOM 0.2MM NH MFT TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i434",
+      "category": "HIT",
+      "sku": "40063489",
+      "name": "HIT FIK 625ML M350P25 .18MM 28% MFT NEW TOTAL",
+      "expected": 55,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i435",
+      "category": "HIT",
+      "sku": "40063491",
+      "name": "HIT FIK 400ML M240 P36 0.18 20%MFT TOTAL",
+      "expected": 196,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i436",
+      "category": "HIT",
+      "sku": "40063500",
+      "name": "HIT FIK 125ML M90 P90 NEW L MFT TOTAL",
+      "expected": 23,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i437",
+      "category": "HIT",
+      "sku": "40064461",
+      "name": "HIT RAT GLUE 50G M120 P50 BLUE ART TOTAL",
+      "expected": 21,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i438",
+      "category": "HIT",
+      "sku": "40064462",
+      "name": "HIT RAT GLUE 25G M60 P100 BLUE ART TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i439",
+      "category": "KS",
+      "sku": "40039759",
+      "name": "KS12's Orgasmax MRP 230 MT & E COMP1440 TOTAL",
+      "expected": 1.283,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i440",
+      "category": "KS",
+      "sku": "40041573",
+      "name": "KS Spark 45ml Deo shot (Rs.80)P72 GCPL TOTAL",
+      "expected": 0.792,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i441",
+      "category": "KS",
+      "sku": "40042131",
+      "name": "KS10'S BANANA FLV MRP 100P480 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i442",
+      "category": "KS",
+      "sku": "40042133",
+      "name": "KS10'S EXTRA DOTTED M150 P480 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i443",
+      "category": "KS",
+      "sku": "40042134",
+      "name": "KS3'S MUTUAL ORGASMAX MRP 60P480 TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i444",
+      "category": "KS",
+      "sku": "40042153",
+      "name": "KS10'S MANGO FLV MRP 100P480 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i445",
+      "category": "KS",
+      "sku": "40042155",
+      "name": "KS12'S MUTUAL ORGASMAX MRP 230 P480 TOTAL",
+      "expected": 50,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i446",
+      "category": "KS",
+      "sku": "40042156",
+      "name": "KS20'S RIBBED MRP 200P480 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i447",
+      "category": "KS",
+      "sku": "40042184",
+      "name": "KS10'S CHOCOLATE FLV MRP 100P480 TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i448",
+      "category": "KS",
+      "sku": "40042187",
+      "name": "KS12'S DOTTED DESIR MRP 120P480 TOTAL",
+      "expected": 0.975,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i449",
+      "category": "KS",
+      "sku": "40042190",
+      "name": "KS3'S SKINFEEL MRP 90P480 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i450",
+      "category": "KS",
+      "sku": "40042200",
+      "name": "KS12'S LONGLASTPLEA M150P480 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i451",
+      "category": "KS",
+      "sku": "40042204",
+      "name": "KS12'S RIBBED MRP 120P480 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i452",
+      "category": "KS",
+      "sku": "40042746",
+      "name": "KS LUBE STRAWBERRY 50ML M299 P24 TOTAL",
+      "expected": 13,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i453",
+      "category": "KS",
+      "sku": "40043218",
+      "name": "KS SPARK POWSERIES 135ML M240 P24 GCPL TOTAL",
+      "expected": 0.417,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i454",
+      "category": "KS",
+      "sku": "40043415",
+      "name": "KS Deo-BaseSpark 220mlB1G1 P72 M370 Free TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i455",
+      "category": "KS",
+      "sku": "40043417",
+      "name": "KS Deo-BaseSpark 220ml B1G1 P72M370 Main TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i456",
+      "category": "KS",
+      "sku": "40043423",
+      "name": "KS SPARK POCKET 18ML M70 P80 GCPL TOTAL",
+      "expected": 0.55,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i457",
+      "category": "KS",
+      "sku": "40043577",
+      "name": "KS 2 SPARK+ 1URG B2G1 150ML M460 P8 GCPL TOTAL",
+      "expected": 46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i458",
+      "category": "KS",
+      "sku": "40049857",
+      "name": "KS HONEYMOON SURPRISE KIT M750P8-NEWAW TOTAL",
+      "expected": 57,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i459",
+      "category": "KS",
+      "sku": "40050282",
+      "name": "KS3'S SUPERTHINPLEAS M60P480 TOTAL",
+      "expected": 11,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i460",
+      "category": "KS",
+      "sku": "40050283",
+      "name": "KS20'S ULTRA DELAY M400P480 TOTAL",
+      "expected": 12,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i461",
+      "category": "KS",
+      "sku": "40050284",
+      "name": "KS10'S MANGO PLEASURE M180P480 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i462",
+      "category": "KS",
+      "sku": "40050300",
+      "name": "KS20'S ULTRA DOTTED M400P480 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i463",
+      "category": "KS",
+      "sku": "40056810",
+      "name": "KS10'S BUTTERSCOTCH PO10 FLV M100P480 TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i464",
+      "category": "KS",
+      "sku": "40056974",
+      "name": "KS20'S LONGLAST SYNC M400 P480 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i465",
+      "category": "KS",
+      "sku": "40057966",
+      "name": "KS URGE 120ML M99.00 P48 GCPL TOTAL",
+      "expected": 30,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i466",
+      "category": "KS",
+      "sku": "40057975",
+      "name": "KS RUSH 120ML M99.00 P48 GCPL TOTAL",
+      "expected": 25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i467",
+      "category": "KS",
+      "sku": "40058538",
+      "name": "KS10'S VANILLA EXOTICA M120 P480 SOUTH TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i468",
+      "category": "KS",
+      "sku": "40058543",
+      "name": "KS12'S LONGLAST SYNC M220 P480 TOTAL",
+      "expected": 39,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i469",
+      "category": "KS",
+      "sku": "40058544",
+      "name": "KS10'S SKINFEEL M180 P480 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i470",
+      "category": "KS",
+      "sku": "40058545",
+      "name": "KS20'S LONGLAST PLEAS M300 P480 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i471",
+      "category": "KS",
+      "sku": "40058612",
+      "name": "KS20'S LONGLAST SYNC M360 P480 TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i472",
+      "category": "KS",
+      "sku": "40059071",
+      "name": "KS20'S LONGLAST SYNC M360 P480 STKRD TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i473",
+      "category": "KS",
+      "sku": "40059169",
+      "name": "KS10'S EXTRA DOTTED STRAWBRYM150 P480 TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i474",
+      "category": "KS",
+      "sku": "40059237",
+      "name": "KS3'S EXTRA DOTTED M50 P1440 INCR TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i475",
+      "category": "KS",
+      "sku": "40059244",
+      "name": "KS3'S BANANA FLV M30 P1440 TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i476",
+      "category": "KS",
+      "sku": "40059251",
+      "name": "KS3'S SKINFEEL M60 P1440 INCR TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i477",
+      "category": "KS",
+      "sku": "40059252",
+      "name": "KS3'S LONGLAST PLEA M50 P1440 INCR TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i478",
+      "category": "KS",
+      "sku": "40059253",
+      "name": "KS3'S DOTTED M30 P1440 INCR TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i479",
+      "category": "KS",
+      "sku": "40059255",
+      "name": "KS3'S LONGLAST  SYNC M60 P1440 INCR TOTAL",
+      "expected": 71,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i480",
+      "category": "KS",
+      "sku": "40059261",
+      "name": "KS RUSH AER (PO3)150ML M230 P48 GCPL TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i481",
+      "category": "KS",
+      "sku": "40059268",
+      "name": "KS10'S SKINFEEL STRAWBRY M180 P480 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i482",
+      "category": "KS",
+      "sku": "40059425",
+      "name": "KS3'S EXTRA DOTTED STRAWBRY M50 P1440 TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i483",
+      "category": "KS",
+      "sku": "40059465",
+      "name": "KS10'S EXTRA DOTTED CHOCO M150 P480 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i484",
+      "category": "KS",
+      "sku": "40059474",
+      "name": "KS3'S SKINFEEL STRAWBRY M60 P1440 INCR TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i485",
+      "category": "KS",
+      "sku": "40059476",
+      "name": "KS3'S EXTRA DOTTED CHOCO M50 P1440 INCR TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i486",
+      "category": "KS",
+      "sku": "40059477",
+      "name": "KS3'S SKINFEEL CHOCO M60P1440 INCR TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i487",
+      "category": "KS",
+      "sku": "40059500",
+      "name": "KS10'S SKINFEEL CHOCO M180P480 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i488",
+      "category": "KS",
+      "sku": "40059656",
+      "name": "KS SPARK POCKET 18ML M70 P160 GCPL TOTAL",
+      "expected": 149,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i489",
+      "category": "KS",
+      "sku": "40059677",
+      "name": "KS SPARK POWSERIES 135ML M199 P24 GCPL TOTAL",
+      "expected": 170,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i490",
+      "category": "KS",
+      "sku": "40061377",
+      "name": "KS10'S CHOCOLATE FLV MRP 100P480-LIQ TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i491",
+      "category": "KS",
+      "sku": "40061447",
+      "name": "KS10'S STRAWBERRY PLEASURE M180P480-LIQ TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i492",
+      "category": "KS",
+      "sku": "40061510",
+      "name": "KS SPARK AER (PO3)150ML M230 P48 NFR TOTAL",
+      "expected": 47,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i493",
+      "category": "KS",
+      "sku": "40062000",
+      "name": "KS SPARK 45ML DEO SHOT M80 P144 GCPL NFR TOTAL",
+      "expected": 21,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i494",
+      "category": "KS",
+      "sku": "40062325",
+      "name": "KS3'S BANANA FLV M30P1440 NEWAW TOTAL",
+      "expected": 50,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i495",
+      "category": "KS",
+      "sku": "40062326",
+      "name": "KS3'S MANGO FLV M30 P1440 INCR NEWAW TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i496",
+      "category": "KS",
+      "sku": "40062328",
+      "name": "KS3'S RIBBED M30 P1440 INCR NEWAW TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i497",
+      "category": "KS",
+      "sku": "40062331",
+      "name": "KS10'S STRAWBERRYFLV M120P480SOUTH NEWAW TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i498",
+      "category": "KS",
+      "sku": "40062334",
+      "name": "KS3S CHOCOLATEFLV M30 P1440 INCRSD NEWAW TOTAL",
+      "expected": 24,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i499",
+      "category": "KS",
+      "sku": "40062336",
+      "name": "KS3'S STRAWBERRYFLV M30 P1440 INCR NEWAW TOTAL",
+      "expected": 21,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i500",
+      "category": "KS",
+      "sku": "40062339",
+      "name": "KS20'S LONGLAST PLEAS M300 P480 NEWAW TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i501",
+      "category": "KS",
+      "sku": "40062343",
+      "name": "KS10'S LONGLASTPLEA M150 P480 NEWAW TOTAL",
+      "expected": 96,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i502",
+      "category": "KS",
+      "sku": "40062349",
+      "name": "KS3'S DOTTED M30 P1440 INCR NEWAW TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i503",
+      "category": "KS",
+      "sku": "40062385",
+      "name": "KS SPARK AER 120 ML M99 P48 NFR TOTAL",
+      "expected": 505.27099999999996,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i504",
+      "category": "KS",
+      "sku": "40062517",
+      "name": "KS3'S LONGLAST PLEA M50 P1440 INCR NEWAW TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i505",
+      "category": "KS",
+      "sku": "40062518",
+      "name": "KS20'S RIBBED M200 P480 NEWAW TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i506",
+      "category": "KS",
+      "sku": "40062519",
+      "name": "KS10'S RIBBED M100 P480 NEWAW TOTAL",
+      "expected": 25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i507",
+      "category": "KS",
+      "sku": "40062523",
+      "name": "KS10'S STRAWBERRYFLV M100 P480 NEWAW TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i508",
+      "category": "KS",
+      "sku": "40062524",
+      "name": "KS10'S CHOCOLATE FLV M100 P480 NEWAW TOTAL",
+      "expected": 45,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i509",
+      "category": "KS",
+      "sku": "40062530",
+      "name": "KS THRILL AER 150ML M230 P24 HIGH RM TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i510",
+      "category": "KS",
+      "sku": "40062531",
+      "name": "KS BLAZE AER 150ML M230 P24 HIGH RM TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i511",
+      "category": "KS",
+      "sku": "40062536",
+      "name": "KS20'S DOTTED M200 P480 NEW AW TOTAL",
+      "expected": 31,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i512",
+      "category": "KS",
+      "sku": "40062549",
+      "name": "KS SPARK B1G1 PSERIES 135ML M199 P12GCPL TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i513",
+      "category": "KS",
+      "sku": "40062605",
+      "name": "KS SPARK 45ML DEO SHOT M80P72 GCPL NFR TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i514",
+      "category": "KS",
+      "sku": "40062858",
+      "name": "KS10'S DOTTED M100 P480 NEWAW TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i515",
+      "category": "KS",
+      "sku": "40063603",
+      "name": "KS SPARK MEGA 190ML M299 P72 NFR TOTAL",
+      "expected": 89,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i516",
+      "category": "NUPUR",
+      "sku": "40050590",
+      "name": "NUPUR PURE HEENA 10GHDPE BAG M5.00 P600 TOTAL",
+      "expected": 25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i517",
+      "category": "NUPUR",
+      "sku": "40062452",
+      "name": "NUPUR PURE HENNA 500G M200 P24 GT NEW TOTAL",
+      "expected": 23,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i518",
+      "category": "NUPUR",
+      "sku": "40063792",
+      "name": "NUPUR PURE HENNA 100G M40 P144 NEW TOTAL",
+      "expected": 29,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i519",
+      "category": "NUPUR",
+      "sku": "40063793",
+      "name": "NUPUR PURE HENNA 200G M80 P72 NEW TOTAL",
+      "expected": 39,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i520",
+      "category": "NUPUR",
+      "sku": "40063805",
+      "name": "NUPUR HEENA 35G M15 P324  -CO TOTAL",
+      "expected": 51,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i521",
+      "category": "OTHERS",
+      "sku": "20043808",
+      "name": "CFB-NO. 1 43G PO4 X 54UNITS ND RS TOTAL",
+      "expected": 284,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i522",
+      "category": "PA",
+      "sku": "40043011",
+      "name": "PA SHAVING FOAM GD MRNG 200G GCPLM185P48 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i523",
+      "category": "PA",
+      "sku": "40043422",
+      "name": "PA GM ULTIMATE 4X 130 ML M299 P18 GCPL TOTAL",
+      "expected": 24,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i524",
+      "category": "PA",
+      "sku": "40043458",
+      "name": "PA 2X GM INTENSE 120ML M225 P24 GCPL TOTAL",
+      "expected": 22,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i525",
+      "category": "PA",
+      "sku": "40043461",
+      "name": "PA REGAL 4X 130 ML M299 P18 GCPL TOTAL",
+      "expected": 10.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i526",
+      "category": "PA",
+      "sku": "40043532",
+      "name": "PA ESSENTIAL GROOMING KIT M460P6 TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i527",
+      "category": "PA",
+      "sku": "40043556",
+      "name": "*PA SC COOL BLUE 84G M75 P48 TOTAL",
+      "expected": 0.167,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i528",
+      "category": "PA",
+      "sku": "40043571",
+      "name": "*PA SC CLASSIC 84G M75 P48 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i529",
+      "category": "PA",
+      "sku": "40049906",
+      "name": "PA AMAZONWOODS 120ML M349 P24 GCPL TOTAL",
+      "expected": 192.25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i530",
+      "category": "PA",
+      "sku": "40049949",
+      "name": "PA SIGNATURE COLLECTION KIT M899P6 TOTAL",
+      "expected": 62.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i531",
+      "category": "PA",
+      "sku": "40050073",
+      "name": "PA EDP GOOD MORNING 50ML G M399 P12 TOTAL",
+      "expected": 26,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i532",
+      "category": "PA",
+      "sku": "40050107",
+      "name": "PA EDP VOYAGE 50ML G M399 P12 TOTAL",
+      "expected": 48,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i533",
+      "category": "PA",
+      "sku": "40050188",
+      "name": "*PA BS 650 ml Damage free (MRP 710)P18 TOTAL",
+      "expected": 0.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i534",
+      "category": "PA",
+      "sku": "40050301",
+      "name": "PA EDP 4X20ML GIFT SET M849 P24 TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i535",
+      "category": "PA",
+      "sku": "40050305",
+      "name": "PREMIUM EDC GB 50ML M135P96 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i536",
+      "category": "PA",
+      "sku": "40050306",
+      "name": "PREMIUM EDC GB 100ML M175P48 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i537",
+      "category": "PA",
+      "sku": "40050628",
+      "name": "*PA SOAP COOLBLUE 4X125GPO4M320.00 P27 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i538",
+      "category": "PA",
+      "sku": "40050630",
+      "name": "*PA SOAP COOLBLUE 125GM 80.00 P108 GCPL TOTAL",
+      "expected": 6.435,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i539",
+      "category": "PA",
+      "sku": "40050796",
+      "name": "*PASOAPPURELXRY4X125GPO4M320P27GCPL TOTAL",
+      "expected": 3.926,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i540",
+      "category": "PA",
+      "sku": "40056535",
+      "name": "PA SAVANNA FRESH 120ML M349 P24 GCPL TOTAL",
+      "expected": 19,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i541",
+      "category": "PA",
+      "sku": "40056809",
+      "name": "PA EDP HARMONY 100ML GT TSTR M599 P6 TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i542",
+      "category": "PA",
+      "sku": "40056903",
+      "name": "PA EDP HARMONY 100ML G M799 P6 MT TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i543",
+      "category": "PA",
+      "sku": "40056967",
+      "name": "PA NATURELCOLLECMISTYTRAIL150ML M260P72 TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i544",
+      "category": "PA",
+      "sku": "40057131",
+      "name": "PA EDP OUD 100ML M999 P12 ECOM TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i545",
+      "category": "PA",
+      "sku": "40057243",
+      "name": "PA EDP OUD 100ML M599 P12 MT TOTAL",
+      "expected": 58.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i546",
+      "category": "PA",
+      "sku": "40057277",
+      "name": "PA EDP HARMONY 50ML M399P12 - MT TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i547",
+      "category": "PA",
+      "sku": "40057536",
+      "name": "PA EDP 4X20ML WIN GFT SET M849P12 TOTAL",
+      "expected": 16.083,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i548",
+      "category": "PA",
+      "sku": "40057848",
+      "name": "PA EDP SAMURAI 100ML G M599 P12 TOTAL",
+      "expected": 35.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i549",
+      "category": "PA",
+      "sku": "40058267",
+      "name": "PA NEO MEGA 220 ML M350 P72 GCPL TOTAL",
+      "expected": 0.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i550",
+      "category": "PA",
+      "sku": "40058268",
+      "name": "PA VOYAGE MEGA 220 ML M350P72 GCPL TOTAL",
+      "expected": 0.931,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i551",
+      "category": "PA",
+      "sku": "40058313",
+      "name": "PA AMAZONWOODS 120ML M399 P24 EC TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i552",
+      "category": "PA",
+      "sku": "40058315",
+      "name": "PA AMAZON WOODS 40ML TESTR M1 P48 FRW TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i553",
+      "category": "PA",
+      "sku": "40058326",
+      "name": "PA AMAZONWOODS 120ML M225 P48 (8*6)INNER TOTAL",
+      "expected": 90.625,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i554",
+      "category": "PA",
+      "sku": "40059259",
+      "name": "PA GM AER 150ML (PO3 TO) M225 P48GCPL TOTAL",
+      "expected": 0.437,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i555",
+      "category": "PA",
+      "sku": "40059316",
+      "name": "*PA SOAP PURE LXRY125GB3G1 M200 P27 N TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i556",
+      "category": "PA",
+      "sku": "40059319",
+      "name": "*PA SOAP GD MRNG 125G B3G1 M200 P27 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i557",
+      "category": "PA",
+      "sku": "40059325",
+      "name": "PA VOYAGE AER 150 ML (PO3) M250 P48 GCPL TOTAL",
+      "expected": 0.437,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i558",
+      "category": "PA",
+      "sku": "40059326",
+      "name": "PA NEO AER 150ML (PO3) M250 P48 GCPL TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i559",
+      "category": "PA",
+      "sku": "40059400",
+      "name": "PA EDP SAMURAI 100ML G M399 P12 TOTAL",
+      "expected": 21,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i560",
+      "category": "PA",
+      "sku": "40059403",
+      "name": "*PASOAPCOOLBLUE125GB3G1M200P27GCPL TOTAL",
+      "expected": 7,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i561",
+      "category": "PA",
+      "sku": "40059406",
+      "name": "PA EDP KNIGHT 100ML G M399 P12 TOTAL",
+      "expected": 25,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i562",
+      "category": "PA",
+      "sku": "40059407",
+      "name": "PA EDP OUD 100ML M399 P12 GT TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i563",
+      "category": "PA",
+      "sku": "40059412",
+      "name": "PA EDP EUPHORIA100ML(3+1) GT TST M599P6 TOTAL",
+      "expected": 0.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i564",
+      "category": "PA",
+      "sku": "40059421",
+      "name": "PA EDP HARMONY 100ML(3+1)GT TSTR M599 P6 TOTAL",
+      "expected": 60,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i565",
+      "category": "PA",
+      "sku": "40059565",
+      "name": "PA FEDP 4X20ML GIFT SET M849 P24 (OKIT) TOTAL",
+      "expected": 2.833,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i566",
+      "category": "PA",
+      "sku": "40059571",
+      "name": "PA EDP CONQUER 100ML(3+1)GT TSTR M599P6 TOTAL",
+      "expected": 65,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i567",
+      "category": "PA",
+      "sku": "40059618",
+      "name": "PA EDP DISCOVERER 100ML M799 P6 -  MT TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i568",
+      "category": "PA",
+      "sku": "40059648",
+      "name": "PA VOYAGE POCKET 18ML M70 P160 GCPL TOTAL",
+      "expected": 44,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i569",
+      "category": "PA",
+      "sku": "40059654",
+      "name": "PA GM DEOSHOT 40ML HANG M80 P144 TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i570",
+      "category": "PA",
+      "sku": "40059678",
+      "name": "PA TRANCE MIST 135ML M199 P24 GCPL TOTAL",
+      "expected": 30.875,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i571",
+      "category": "PA",
+      "sku": "40059693",
+      "name": "PA GM POCKET 18ML M70 P20GCPL TOTAL",
+      "expected": 13,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i572",
+      "category": "PA",
+      "sku": "40059716",
+      "name": "PA FEM EDP GRACE 100ML M799 P6-C TOTAL",
+      "expected": 46,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i573",
+      "category": "PA",
+      "sku": "40059730",
+      "name": "PA FEM EDP POISE 100ML M799 P6-C TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i574",
+      "category": "PA",
+      "sku": "40059731",
+      "name": "PA FEM EDP VERVE 100ML M799 P6-C TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i575",
+      "category": "PA",
+      "sku": "40059732",
+      "name": "PA FEM EDP ALLURE 100ML M799 P6-C TOTAL",
+      "expected": 24,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i576",
+      "category": "PA",
+      "sku": "40060185",
+      "name": "PA EDP ETERNITY 100ML G M399 P12 TOTAL",
+      "expected": 39.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i577",
+      "category": "PA",
+      "sku": "40060282",
+      "name": "PA ASL CB SPLASH 100ML M225 P36 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i578",
+      "category": "PA",
+      "sku": "40060345",
+      "name": "PA SOAP PURE LXRY 4X125GPO4 M260 P27GCPL TOTAL",
+      "expected": 21,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i579",
+      "category": "PA",
+      "sku": "40060347",
+      "name": "PA SOAP COOLBLUE 4X125GPO4 M260 P27 TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i580",
+      "category": "PA",
+      "sku": "40060423",
+      "name": "PA TBLM (5+1) 40+8TSTR M225 P40 (8*6)INR TOTAL",
+      "expected": 6.125,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i581",
+      "category": "PA",
+      "sku": "40060424",
+      "name": "PA TUSCANY BLM120ML M225 P48 (8*6)INNER TOTAL",
+      "expected": 11,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i582",
+      "category": "PA",
+      "sku": "40060425",
+      "name": "PA ATLANTIC WVE 120ML M225 P48 (8*6)INNR TOTAL",
+      "expected": 32,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i583",
+      "category": "PA",
+      "sku": "40060736",
+      "name": "PA CB AER 150ML M225 P48 GCPL TOTAL",
+      "expected": 0.208,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i584",
+      "category": "PA",
+      "sku": "40061027",
+      "name": "PA BS ANTI DANDRUFF  650 ML M750 P18 TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i585",
+      "category": "PA",
+      "sku": "40061030",
+      "name": "PA BS SB 650 ML M750 P18 TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i586",
+      "category": "PA",
+      "sku": "40061668",
+      "name": "PA GM NEW AER 150ML M225 P48 TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i587",
+      "category": "PA",
+      "sku": "40061670",
+      "name": "PA VOYAGE NEW AER 150 ML M250 P48 TOTAL",
+      "expected": 60,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i588",
+      "category": "PA",
+      "sku": "40061718",
+      "name": "PA 2VOY 1 NEO AER 150ML M500 P16 GCPL TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i589",
+      "category": "PA",
+      "sku": "40061999",
+      "name": "PA GM POCKET 18ML M70 P160 GCPL TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i590",
+      "category": "PA",
+      "sku": "40062378",
+      "name": "PA EDP 2X20ML EUPHORIA+CONQUER M799 P24 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i591",
+      "category": "PA",
+      "sku": "40062386",
+      "name": "PA COOLBLUE MEGA 220ML M1050 P24 GCPL TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i592",
+      "category": "PA",
+      "sku": "40062391",
+      "name": "PA FEDP 2X20ML ALLURE+GRACE M799 P24 TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i593",
+      "category": "PA",
+      "sku": "40062550",
+      "name": "PA TRANCE B1G1  MIST 135ML M199 P12 GCPL TOTAL",
+      "expected": 26,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i594",
+      "category": "PA",
+      "sku": "40062829",
+      "name": "PA FEDP TWIN ALLURE+GRACE 100ML M1599P10 TOTAL",
+      "expected": 17,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i595",
+      "category": "PA",
+      "sku": "40063277",
+      "name": "PAEDP EUPH 100ML (10+2)M599 P10 GT NEWAW TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i596",
+      "category": "PA",
+      "sku": "40063408",
+      "name": "PA EDP 4X20ML WIN GFT SET M649P12 RW TOTAL",
+      "expected": 1.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i597",
+      "category": "PA",
+      "sku": "40063539",
+      "name": "PA NEO NEW AER 190ML M299 P72 TOTAL",
+      "expected": 35,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i598",
+      "category": "PA",
+      "sku": "40063540",
+      "name": "PA DEO-SIGN VOYAGE 190ML M299 P72 TOTAL",
+      "expected": 51,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i599",
+      "category": "PA",
+      "sku": "40063967",
+      "name": "PA LUXURY GROOMING KIT M1149 P6 EDP TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i600",
+      "category": "PA",
+      "sku": "40063969",
+      "name": "PA GD MRNG GROOMING KIT M849P6 POLY TOTAL",
+      "expected": 14,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i601",
+      "category": "PA",
+      "sku": "40064088",
+      "name": "PA NEO REFRESH 150ML B1G1 M250 P24 TOTAL",
+      "expected": 80,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i602",
+      "category": "PA",
+      "sku": "40064330",
+      "name": "PA COOL BLUE PREMIUM BS 150ML M225 P48 TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i603",
+      "category": "PA",
+      "sku": "40064521",
+      "name": "PA STORM AER 150ML M225 P48 NAW TOTAL",
+      "expected": 35,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i604",
+      "category": "PA",
+      "sku": "40031422",
+      "name": "GodprotektMagicHwNEEM 99.9%9gCombiM40P48 TOTAL",
+      "expected": 14,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i605",
+      "category": "PA",
+      "sku": "40033193",
+      "name": "Prt GrmFight Ref HW Aqua1500ml M199P6 TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i606",
+      "category": "PA",
+      "sku": "40038287",
+      "name": "GodMagic RTM HandWash LimeRef 9g M10P360 TOTAL",
+      "expected": 54.997,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i607",
+      "category": "PA",
+      "sku": "40039426",
+      "name": "GodMagic RTM FlrClnr LavdrCmb55ml M55P30 TOTAL",
+      "expected": 30.433,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i608",
+      "category": "PA",
+      "sku": "40041632",
+      "name": "Prt GrmFightHW Lim&EuRef725ml M189P18-MT TOTAL",
+      "expected": 0.667,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i609",
+      "category": "PA",
+      "sku": "40041670",
+      "name": "Prt GrmFighterHW AquaRef725ml M189P18-MT TOTAL",
+      "expected": 0.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i610",
+      "category": "PA",
+      "sku": "40043918",
+      "name": "GodMag HW NeemRef PO5 45gM49P72MTnewform TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i611",
+      "category": "PA",
+      "sku": "40057248",
+      "name": "GodMAGCFLRCLNRLVDRCMB220MLM220P18(1B+4R) TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i612",
+      "category": "PA",
+      "sku": "40059038",
+      "name": "GODMAGRTMFLRCLNRLAVREF55MLPO8 M320P16 EC TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i613",
+      "category": "PA",
+      "sku": "40059778",
+      "name": "SPIC TC M79 P24 TOTAL",
+      "expected": 564.792,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i614",
+      "category": "PA",
+      "sku": "40060086",
+      "name": "GODMAGRTM FLRCLNRLAVREF55ML PO3 M120 P48 TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i615",
+      "category": "PA",
+      "sku": "40060122",
+      "name": "PROTKT GRMFIGHTERHW AQUAREF725ML M109P18 TOTAL",
+      "expected": 0.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i616",
+      "category": "PA",
+      "sku": "40062346",
+      "name": "SPIC TC 525 ML M99 P24 TOTAL",
+      "expected": 145.5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i617",
+      "category": "PA",
+      "sku": "40062347",
+      "name": "SPIC TC 1L M189 P12 TOTAL",
+      "expected": 103,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i618",
+      "category": "PA",
+      "sku": "40062879",
+      "name": "PRTGRMFGHTHW LIM&EUREF725ML M109P18 STKR TOTAL",
+      "expected": 44,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i619",
+      "category": "PA",
+      "sku": "40062880",
+      "name": "PRTGRMFGHTERHW AQUAREF725ML M109P18 STKR TOTAL",
+      "expected": 24,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i620",
+      "category": "PA",
+      "sku": "40063527",
+      "name": "SPIC TC COMBI (2.5L) M378 P6 TOTAL",
+      "expected": 41,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i621",
+      "category": "PA",
+      "sku": "40063685",
+      "name": "PROTET GRMFIGHTHW LIM&EUREF650ML M99P18 TOTAL",
+      "expected": 34,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i622",
+      "category": "PA",
+      "sku": "40063686",
+      "name": "PROTKT GRMFIGHTERHW AQUAREF650ML M99P18 TOTAL",
+      "expected": 132,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i623",
+      "category": "PA",
+      "sku": "40063822",
+      "name": "GODMAGIC RTM HW LIME 9G M10P360 (11+1) TOTAL",
+      "expected": 45,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i624",
+      "category": "PA",
+      "sku": "40064219",
+      "name": "GODMAGIC RTMHW LIME9G PO12(11+1)M110 P30 TOTAL",
+      "expected": 75,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i625",
+      "category": "SOAP",
+      "sku": "40037311",
+      "name": "*No1 Lime&AV100g Singles M35P144 INST TOTAL",
+      "expected": 0.132,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i626",
+      "category": "SOAP",
+      "sku": "40039210",
+      "name": "*No1 San Tur 150G B3G1 M175 P24-MT(New) TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i627",
+      "category": "SOAP",
+      "sku": "40049858",
+      "name": "*No1 Lime&AV100g Singles M40P144 INST TOTAL",
+      "expected": 1.118,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i628",
+      "category": "SOAP",
+      "sku": "40050204",
+      "name": "*FreshGlow 100g PO4 M175 P36 New TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i629",
+      "category": "SOAP",
+      "sku": "40050205",
+      "name": "*Crowning Glory 75g PO4 M150 P50 New TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i630",
+      "category": "SOAP",
+      "sku": "40057079",
+      "name": "*NO1 LIME&ALO 100G P5 M145 P36 ROI ND TOTAL",
+      "expected": 0.333,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i631",
+      "category": "SOAP",
+      "sku": "40057850",
+      "name": "GN1 SAN &TUR100G PO5 M115 P36 EST NDSGN TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i632",
+      "category": "SOAP",
+      "sku": "40057852",
+      "name": "GN1 LIM&ALOE 100G PO5 M115 P36 EST NDSGN TOTAL",
+      "expected": 6,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i633",
+      "category": "SOAP",
+      "sku": "40058643",
+      "name": "NO1 COCONEEM 43G PO4 M40 P54 TFM 70% TOTAL",
+      "expected": 134,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i634",
+      "category": "SOAP",
+      "sku": "40058678",
+      "name": "*NO1 KESR MC 100G PO5 M155P36 ROI ND TOTAL",
+      "expected": 0.611,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i635",
+      "category": "SOAP",
+      "sku": "40058680",
+      "name": "*NO1 JASMINE100G PO5 M145 P36 S40 RSTRD TOTAL",
+      "expected": 8,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i636",
+      "category": "SOAP",
+      "sku": "40058811",
+      "name": "NO1 SAN&TUR 47G PO4 M40 P54 NEW ND RSTRD TOTAL",
+      "expected": 0,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i637",
+      "category": "SOAP",
+      "sku": "40059046",
+      "name": "NO1 SAN TUR 150G B3G1 M190 P24-MT NDSGN TOTAL",
+      "expected": 0.958,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i638",
+      "category": "SOAP",
+      "sku": "40059156",
+      "name": "NO1 LIMEALOE 150G B3G1F M190 P24 FREE-MT TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i639",
+      "category": "SOAP",
+      "sku": "40059163",
+      "name": "NO1 COCONEEM 150G B3G1F M190P24-MT4+1FRW TOTAL",
+      "expected": 6,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i640",
+      "category": "SOAP",
+      "sku": "40059180",
+      "name": "NO1 COCONEEM 150G B3G1F M190 P24-MT ND TOTAL",
+      "expected": 4,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i641",
+      "category": "SOAP",
+      "sku": "40059274",
+      "name": "NO1 COCONEEM 150G B3G1F M190 P24-MT4+1 TOTAL",
+      "expected": 22,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i642",
+      "category": "SOAP",
+      "sku": "40059529",
+      "name": "NO1 SAN& T 100G PO5 M130 P36 ROI ND NMP1 TOTAL",
+      "expected": 3,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i643",
+      "category": "SOAP",
+      "sku": "40059784",
+      "name": "*NO1SANTUR45GPO4M40P54NEWNDRSTRD TOTAL",
+      "expected": 0.87,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i644",
+      "category": "SOAP",
+      "sku": "40060248",
+      "name": "NO1 SANDAL&TUR150GPO9 M380P10 ECOMFK ND TOTAL",
+      "expected": 2,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i645",
+      "category": "SOAP",
+      "sku": "40060792",
+      "name": "NO1 RSEWTR ALMND 43G PO4M40P54 RSTRD NF TOTAL",
+      "expected": 90,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i646",
+      "category": "SOAP",
+      "sku": "40060852",
+      "name": "NO1 KESAR MC 43G PO4 M40 P54 RSTRD NF TOTAL",
+      "expected": 17,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i647",
+      "category": "SOAP",
+      "sku": "40060856",
+      "name": "NO1 KESARMC 150G B3G1 M190P24MT RSTRD NF TOTAL",
+      "expected": 286,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i648",
+      "category": "SOAP",
+      "sku": "40061038",
+      "name": "NO1 SAN&TUR150GPO9 M449P10ECOMFKND RSTRD TOTAL",
+      "expected": 5,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i649",
+      "category": "SOAP",
+      "sku": "40061048",
+      "name": "NO1SAN&TUR150GPO9 M449P10 ECOMFKND RSTRD TOTAL",
+      "expected": 16,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i650",
+      "category": "SOAP",
+      "sku": "40061837",
+      "name": "NO1 LIME&ALOE150GPO9 M449P10 ECOMFK ND TOTAL",
+      "expected": 18,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i651",
+      "category": "SOAP",
+      "sku": "40062071",
+      "name": "GODREJ SHIKAKAI 75G M35 P160 TOTAL",
+      "expected": 50,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i652",
+      "category": "SOAP",
+      "sku": "40062450",
+      "name": "NO1LIM&AL150GPO9 M449P10ECOMFKND RSTR NF TOTAL",
+      "expected": 20,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i653",
+      "category": "SOAP",
+      "sku": "40062506",
+      "name": "NO1 RSE ALMD 100G PO5 M130 P36 RSTRD NF TOTAL",
+      "expected": 108,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i654",
+      "category": "SOAP",
+      "sku": "40062914",
+      "name": "NO1LIMALO 150G B3G1F M175 P24MT RSTRD NF TOTAL",
+      "expected": 251,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i655",
+      "category": "SOAP",
+      "sku": "40062935",
+      "name": "NO1SAN TUR 150G B3G1 M175 P24 MTND RSTRD TOTAL",
+      "expected": 263,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i656",
+      "category": "SOAP",
+      "sku": "40063185",
+      "name": "NO1 ASSORTEDPACK 150GPO5 M299P12 MTRSTRD TOTAL",
+      "expected": 10,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i657",
+      "category": "SOAP",
+      "sku": "40063279",
+      "name": "NO1 LIME&AV 47G PO4 M40 P54 C RSTRD NF2 TOTAL",
+      "expected": 1190,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i658",
+      "category": "SOAP",
+      "sku": "40063281",
+      "name": "NO1 SAN&TUR 47GPO4 M40P54 ND RSTRD NF2 TOTAL",
+      "expected": 5445,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i659",
+      "category": "SOAP",
+      "sku": "40063409",
+      "name": "NO1 SAN TUR 150G B3G1 M175 P24 FREE-MT TOTAL",
+      "expected": 9,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i660",
+      "category": "SOAP",
+      "sku": "40063415",
+      "name": "NO1 SAN TUR 150G B3G1 M175 P24-MT (4+1) TOTAL",
+      "expected": 61,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i661",
+      "category": "SOAP",
+      "sku": "40063438",
+      "name": "NO1 JASMINE100G PO5 M125 P36 NDRSTRD TOTAL",
+      "expected": 193,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i662",
+      "category": "SOAP",
+      "sku": "40063439",
+      "name": "NO1 LIME&ALO 100GP5 M125 P36 ROIRSTRD NF TOTAL",
+      "expected": 273,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i663",
+      "category": "SOAP",
+      "sku": "40063441",
+      "name": "NO1 JASMINE100G PO5 M115 P36 S40ND RSTRD TOTAL",
+      "expected": 54,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i664",
+      "category": "SOAP",
+      "sku": "40063442",
+      "name": "NO1 SAN& T 100G PO5 M125 P36 ROI RSTRD TOTAL",
+      "expected": 2346.944,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i665",
+      "category": "SOAP",
+      "sku": "40063444",
+      "name": "NO1 SAN& T 100G PO5 M115P36 ND RSTRD TOTAL",
+      "expected": 27,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i666",
+      "category": "SOAP",
+      "sku": "40063445",
+      "name": "NO1LIM&ALO 100GP5 M115 P36 ND RSTRD NF TOTAL",
+      "expected": 63,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i667",
+      "category": "SOAP",
+      "sku": "40063608",
+      "name": "NO1 KESR MC 100G PO5 M135 P36 RSTRD NF TOTAL",
+      "expected": 14,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i668",
+      "category": "SOAP",
+      "sku": "40063609",
+      "name": "NO1LIME&AV 125G PO4 M125 P30 RSTRD NF TOTAL",
+      "expected": 279,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i669",
+      "category": "SOAP",
+      "sku": "40063646",
+      "name": "NO1 SAN&TUR 43G PO4 M40 P54 NEW ND RSTRD TOTAL",
+      "expected": 15,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i670",
+      "category": "SOAP",
+      "sku": "40063649",
+      "name": "NO1 LIME&AV 43G PO4 M40 P54 C RSTRD NF TOTAL",
+      "expected": 118,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i671",
+      "category": "SOAP",
+      "sku": "40063657",
+      "name": "NO1JASM&MC 43G PO4 M40 P54 C ND RSTRD TOTAL",
+      "expected": 447,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i672",
+      "category": "SOAP",
+      "sku": "40063678",
+      "name": "NO1LIMALO150G B3G1F M175 P24 MT RSTRD NF TOTAL",
+      "expected": 1,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i673",
+      "category": "SOAP",
+      "sku": "40063768",
+      "name": "NO1SANDAL&TUR 125G PO4 M125 P30 ND RSTRD TOTAL",
+      "expected": 19,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i674",
+      "category": "SOAP",
+      "sku": "40063948",
+      "name": "NO1 LIME&AV 43G PO4 M40 P54 C R.STRD NF2 TOTAL",
+      "expected": 1640,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    },
+    {
+      "id": "i675",
+      "category": "SOAP",
+      "sku": "40064503",
+      "name": "NO1 LIME&ALO 100GP5 M125 P36 RSTRD NF2 TOTAL",
+      "expected": 218,
+      "counted": null,
+      "remark": "",
+      "extra": false
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1783528101288",
+      "staffId": "s14",
+      "category": "CINTHOL",
+      "status": "active",
+      "startedAt": 1783528101288,
+      "finishedAt": null,
+      "remark": ""
+    },
+    {
+      "id": "a1783528137508",
+      "staffId": "s02",
+      "category": "EZEE",
+      "status": "active",
+      "startedAt": 1783528137508,
+      "finishedAt": null,
+      "remark": ""
+    }
+  ]
+}
